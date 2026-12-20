@@ -6,10 +6,10 @@ Das Projekt implementiert einen lokalen Prototyp zur automatisierten E-Mail-Extr
 
 ## Projektstruktur
 
-- `Dateien/Umgebung/` – Docker-Konfiguration und Datenbankschema
-- `Dateien/Workflow/` – n8n-Workflows, Vorverarbeitung, Validierung und Systemprompt
-- `Dateien/Daten_Auswertung/` – Testdaten und Auswertungen (10 Entwicklungs- und 40 Evaluationsmails)
-- `Dateien/Weitere_Screenshots/` – Screenshots der Haupt- und Review-Workflows
+- `Umgebung/` – Docker-Konfiguration und Datenbankschema
+- `Workflow/` – n8n-Workflows, Vorverarbeitung, Validierung und Systemprompt
+- `Daten_Auswertung/` – Testdaten und Auswertungen (10 Entwicklungs- und 40 Evaluationsmails)
+- `Weitere_Screenshots/` – Screenshots der Haupt- und Review-Workflows
 
 ## Hinweise
 
