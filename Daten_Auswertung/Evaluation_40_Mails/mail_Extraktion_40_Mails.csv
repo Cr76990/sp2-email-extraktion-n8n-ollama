@@ -1,0 +1,693 @@
+mail_id;extraktion_id;absender;betreff;empfangen_am;originaltext;modell;kategorie;datum;dringlichkeit;kontakt;zusammenfassung;review_status;dauer_ms;review_korrektur;erstellt_am;review_grund
+1;1;kiprojektn8n@gmail.com;Announcement of revised business travel policy;2026-11-10 11:26:16+01;"Dear Colleagues,
+
+The revised business travel policy will become effective on 1 January 2027. The update clarifies approval responsibilities, hotel booking limits, and the documentation required for travel expenses. All trips must be approved by the relevant department manager before tickets are purchased. Please review the policy on the company intranet before arranging your next business trip. The Travel Administration team will host a short information session later this month.
+
+Employees who travel frequently should pay particular attention to the updated booking limits. Existing bookings made before the effective date do not need to be changed unless the Travel Administration team contacts you. Please direct any questions about exceptional travel arrangements to your department manager.
+
+Kind regards,
+Nathan Edwards, Administration
+
+Telefon (fiktive Testdaten): +49 000 0000001";llama3.1:8b;Sonstiges;2027-01-01;niedrig;Nathan Edwards, +49 000 0000001;Der Absender kündigt eine geänderte Geschäftsreise-Policy an, die am 1. Januar 2027 in Kraft tritt.;ok;521524;;2026-11-21 22:21:35.883029+01;
+1;41;kiprojektn8n@gmail.com;Announcement of revised business travel policy;2026-11-10 11:26:16+01;"Dear Colleagues,
+
+The revised business travel policy will become effective on 1 January 2027. The update clarifies approval responsibilities, hotel booking limits, and the documentation required for travel expenses. All trips must be approved by the relevant department manager before tickets are purchased. Please review the policy on the company intranet before arranging your next business trip. The Travel Administration team will host a short information session later this month.
+
+Employees who travel frequently should pay particular attention to the updated booking limits. Existing bookings made before the effective date do not need to be changed unless the Travel Administration team contacts you. Please direct any questions about exceptional travel arrangements to your department manager.
+
+Kind regards,
+Nathan Edwards, Administration
+
+Telefon (fiktive Testdaten): +49 000 0000001";mistral:7b;Sonstiges;2027-01-01;niedrig;Nathan Edwards, +49 000 0000001;Der Absender kündigt eine Revision des Geschäftsreise-Policies für den 1. Januar 2027 an und informiert über Änderungen der Genehmigungsverantwortung, Hotelbuchungsgrenzen und erforderliche Reisedokumente.;ok;590304;;2026-11-21 23:35:39.283985+01;
+2;2;kiprojektn8n@gmail.com;Quarter-end inventory count;2026-11-10 11:26:18+01;"Dear Warehouse Supervisors,
+
+The quarter-end inventory count is scheduled for Friday, 18 December. Please ensure that all incoming and outgoing movements are recorded before the count begins. Each storage area should be assigned to a responsible team member. Any differences between physical stock and system quantities must be documented and reported to Inventory Control on the same day. Further instructions will be distributed in the weekly operations update.
+
+Please use the latest inventory sheets and avoid moving stock between storage areas while the count is in progress. Supervisors should verify that all counting teams understand the recording procedure before work starts. The completed count sheets must be submitted to Inventory Control by 4:00 p.m. on Friday.
+
+Best regards,
+Victoria Moore, Supply Chain";llama3.1:8b;Sonstiges;2026-11-13;hoch;Victoria Moore;Der Absender kündigt die Quartalsendbestandsaufnahme am 18. Dezember an und bittet um Einhaltung der Vorgaben.;ok;90669;;2026-11-21 22:23:06.828792+01;
+2;42;kiprojektn8n@gmail.com;Quarter-end inventory count;2026-11-10 11:26:18+01;"Dear Warehouse Supervisors,
+
+The quarter-end inventory count is scheduled for Friday, 18 December. Please ensure that all incoming and outgoing movements are recorded before the count begins. Each storage area should be assigned to a responsible team member. Any differences between physical stock and system quantities must be documented and reported to Inventory Control on the same day. Further instructions will be distributed in the weekly operations update.
+
+Please use the latest inventory sheets and avoid moving stock between storage areas while the count is in progress. Supervisors should verify that all counting teams understand the recording procedure before work starts. The completed count sheets must be submitted to Inventory Control by 4:00 p.m. on Friday.
+
+Best regards,
+Victoria Moore, Supply Chain";mistral:7b;Sonstiges;2026-11-13;hoch;Victoria Moore;Der Absender erinnert an die vierteljährliche Lagerbestandsaufnahme am Freitag, 18. Dezember und gibt Anweisungen zur Durchführung.;ok;120701;;2026-11-21 23:37:40.123759+01;
+3;3;kiprojektn8n@gmail.com;Visitor registration requirements;2026-11-10 11:26:20+01;"Dear Reception Team,
+
+Please apply the updated visitor registration requirements from the beginning of next month. All visitors must be registered with their full name, company, host, and expected departure time. Hosts should collect their visitors at reception and ensure that temporary badges are returned. Visitors who have not been registered in advance may experience delays at check-in. Please share this information with regular external partners.
+
+Please make sure that reception staff have access to the updated registration form before the new procedure starts. Hosts should also notify reception if a planned visit is cancelled or its schedule changes. These steps will help us maintain an accurate overview of everyone on site.
+
+Sincerely,
+Benjamin Turner, Corporate Services";llama3.1:8b;Sonstiges;2026-12-01;niedrig;Benjamin Turner;Der Absender bittet darum, die aktualisierten Besucherregistrierungsanforderungen ab dem nächsten Monat anzuwenden.;ok;88938;;2026-11-21 22:24:35.952979+01;
+3;43;kiprojektn8n@gmail.com;Visitor registration requirements;2026-11-10 11:26:20+01;"Dear Reception Team,
+
+Please apply the updated visitor registration requirements from the beginning of next month. All visitors must be registered with their full name, company, host, and expected departure time. Hosts should collect their visitors at reception and ensure that temporary badges are returned. Visitors who have not been registered in advance may experience delays at check-in. Please share this information with regular external partners.
+
+Please make sure that reception staff have access to the updated registration form before the new procedure starts. Hosts should also notify reception if a planned visit is cancelled or its schedule changes. These steps will help us maintain an accurate overview of everyone on site.
+
+Sincerely,
+Benjamin Turner, Corporate Services";mistral:7b;Sonstiges;2026-12-01;niedrig;Benjamin Turner;Der Absender teilt die aktualisierten Besucherregistrierungsregeln ab dem nächsten Monat mit Vollname, Firma, Gastgeber und erwarteter Abreisezeit mit.;ok;122173;;2026-11-21 23:39:42.43731+01;
+4;4;kiprojektn8n@gmail.com;Change to the customer support escalation process;2026-11-10 11:26:22+01;"Dear Customer Service Team,
+
+Starting 7 December, urgent customer cases must be assigned to the new escalation queue. Cases involving service outages or potential data loss should be marked as high priority immediately. The duty manager will review the queue every hour during business days. Please read the updated workflow before the change takes effect. Questions about the process can be directed to the Service Operations team.
+
+The new queue will replace the current email-based escalation procedure for urgent incidents. Please include the affected service, customer reference, and time of occurrence when creating an escalation. This information will help the duty manager coordinate the response without unnecessary delays.
+
+Regards,
+Amelia Adams, Service Operations
+
+Telefon (fiktive Testdaten): +49 000 0000002";llama3.1:8b;Sonstiges;2026-12-07;hoch;Amelia Adams, +49 000 0000002;Der Absender kündigt an, dass ab dem 7. Dezember die Kundenbeschwerden in eine neue Eskalationsliste eingetragen werden müssen.;ok;100298;;2026-11-21 22:26:16.425496+01;
+4;44;kiprojektn8n@gmail.com;Change to the customer support escalation process;2026-11-10 11:26:22+01;"Dear Customer Service Team,
+
+Starting 7 December, urgent customer cases must be assigned to the new escalation queue. Cases involving service outages or potential data loss should be marked as high priority immediately. The duty manager will review the queue every hour during business days. Please read the updated workflow before the change takes effect. Questions about the process can be directed to the Service Operations team.
+
+The new queue will replace the current email-based escalation procedure for urgent incidents. Please include the affected service, customer reference, and time of occurrence when creating an escalation. This information will help the duty manager coordinate the response without unnecessary delays.
+
+Regards,
+Amelia Adams, Service Operations
+
+Telefon (fiktive Testdaten): +49 000 0000002";mistral:7b;Sonstiges;2026-12-07;hoch;Amelia Adams, +49 000 0000002;Der Absender kündigt eine Änderung des Kundenservice-Eskalationsprozesses ab dem 7. Dezember an und bittet um Lesung der aktualisierten Prozessablauf.;ok;141864;;2026-11-21 23:42:04.487926+01;
+5;5;kiprojektn8n@gmail.com;Confirmation of received company equipment;2026-11-10 11:26:24+01;"Dear Ms. Green,
+
+This message confirms that the laptop, docking station, and security token assigned to you have been recorded in the asset register. Please check the equipment details in the attached inventory summary. Any discrepancies should be reported to IT Support within three working days. Company equipment must be returned when your assignment ends or when a replacement is issued. Thank you for keeping the records accurate.
+
+Please retain the inventory summary for your own records after checking it. If any item is missing, damaged, or assigned to you incorrectly, include its asset number in your report. IT Support will update the register once the information has been verified.
+
+Kind regards,
+Isabella Young, IT Asset Management";llama3.1:8b;Sonstiges;2026-11-13;hoch;Isabella Young;Der Absender bestätigt, dass die von Ihnen zugewiesenen Geräte in das Inventar eingetragen wurden.;ok;86035;;2026-11-21 22:27:42.599223+01;
+5;45;kiprojektn8n@gmail.com;Confirmation of received company equipment;2026-11-10 11:26:24+01;"Dear Ms. Green,
+
+This message confirms that the laptop, docking station, and security token assigned to you have been recorded in the asset register. Please check the equipment details in the attached inventory summary. Any discrepancies should be reported to IT Support within three working days. Company equipment must be returned when your assignment ends or when a replacement is issued. Thank you for keeping the records accurate.
+
+Please retain the inventory summary for your own records after checking it. If any item is missing, damaged, or assigned to you incorrectly, include its asset number in your report. IT Support will update the register once the information has been verified.
+
+Kind regards,
+Isabella Young, IT Asset Management";mistral:7b;Sonstiges;2026-11-13;hoch;Isabella Young;Der Absender bestätigt die Erfassung der Unternehmensausrüstung und bittet um Prüfung der Inventarübersicht.;ok;108520;;2026-11-21 23:43:53.159359+01;
+6;6;kiprojektn8n@gmail.com;Confirming the workshop date;2026-11-10 11:26:31+01;"Dear Ms. Anderson,
+
+Thank you for suggesting dates for the process improvement workshop. We can confirm Wednesday, 16 December, from 9:00 a.m. to 12:00 p.m. The participants will include representatives from Operations, Finance, and Customer Service. Please reserve a room with a screen and video conferencing facilities. We will provide the final participant list two days before the workshop.
+
+Please inform us of any accessibility requirements or dietary restrictions when you send the participant list. If the room equipment is not available, let us know no later than 11 December so that we can make another arrangement. A short summary of the workshop objectives will be circulated before the session.
+
+Best regards,
+Grace Thompson";llama3.1:8b;Termin;2026-12-11;niedrig;Grace Thompson;Der Absender bestätigt den Termin für das Workshop am 16. Dezember von 9:00 bis 12:00 Uhr.;ok;87876;;2026-11-21 22:29:10.622837+01;
+6;46;kiprojektn8n@gmail.com;Confirming the workshop date;2026-11-10 11:26:31+01;"Dear Ms. Anderson,
+
+Thank you for suggesting dates for the process improvement workshop. We can confirm Wednesday, 16 December, from 9:00 a.m. to 12:00 p.m. The participants will include representatives from Operations, Finance, and Customer Service. Please reserve a room with a screen and video conferencing facilities. We will provide the final participant list two days before the workshop.
+
+Please inform us of any accessibility requirements or dietary restrictions when you send the participant list. If the room equipment is not available, let us know no later than 11 December so that we can make another arrangement. A short summary of the workshop objectives will be circulated before the session.
+
+Best regards,
+Grace Thompson";mistral:7b;Termin;2026-12-11;niedrig;Grace Thompson;Der Absender bestätigt den Workshop-Termin am Mittwoch, 16. Dezember von 9:00 bis 12:00 Uhr für die Teilnehmer aus Operations, Finanzen und Kundenservice. Eine Raumreservierung mit Bildschirm und Videokonferenzanlage wird benötigt.;ok;128100;;2026-11-21 23:46:01.390624+01;
+7;7;kiprojektn8n@gmail.com;Meeting request: quarterly project review;2026-11-10 11:26:32+01;"Dear Mr. Johnson,
+
+We would like to arrange the quarterly review of the implementation project. Our project management team is available on Tuesday, 8 December, at 10:00 a.m. or Thursday, 10 December, at 2:00 p.m. The meeting should take approximately one hour. Please let us know which option works best for your team. We will share the agenda and the latest status report in advance.
+
+Please include any topics that require a management decision in your reply. If neither proposed time is suitable, we can look for an alternative during the same week. Kindly ensure that the colleagues responsible for the project milestones are represented.
+
+Kind regards,
+Emily Carter";llama3.1:8b;Termin;2026-12-08;niedrig;Emily Carter;Der Absender kündigt an, den Quartalsprojektüberblick am 8. Dezember um 10:00 Uhr oder am 10. Dezember um 14:00 Uhr zu besprechen.;ok;100194;;2026-11-21 22:30:50.973594+01;
+7;47;kiprojektn8n@gmail.com;Meeting request: quarterly project review;2026-11-10 11:26:32+01;"Dear Mr. Johnson,
+
+We would like to arrange the quarterly review of the implementation project. Our project management team is available on Tuesday, 8 December, at 10:00 a.m. or Thursday, 10 December, at 2:00 p.m. The meeting should take approximately one hour. Please let us know which option works best for your team. We will share the agenda and the latest status report in advance.
+
+Please include any topics that require a management decision in your reply. If neither proposed time is suitable, we can look for an alternative during the same week. Kindly ensure that the colleagues responsible for the project milestones are represented.
+
+Kind regards,
+Emily Carter";mistral:7b;Termin;2026-12-08;niedrig;Emily Carter;Der Absender bittet um ein Treffen zur vierteljährlichen Prüfung des Implementierungsprojekts.;ok;98239;;2026-11-21 23:47:39.738867+01;
+8;8;kiprojektn8n@gmail.com;Bestellung von Headsets für den Kundenservice;2026-11-10 11:26:37+01;"Sehr geehrte Damen und Herren,
+
+hiermit bestellen wir 18 kabelgebundene Headsets mit USB-Anschluss und Geräuschunterdrückung. Die Geräte sollen mit Windows 11 kompatibel sein und über ein Mikrofon mit Stummschaltung verfügen. Bitte senden Sie uns vorab eine Auftragsbestätigung mit Einzel- und Gesamtpreis. Als Lieferadresse verwenden Sie bitte unseren Standort in Wiesbaden, Abteilung Kundenservice. Wir bitten um Lieferung bis zum 14. Dezember.
+
+Bitte teilen Sie uns mit, ob die Headsets einzeln verpackt oder gesammelt geliefert werden. Sollte der gewünschte Liefertermin nicht eingehalten werden können, benötigen wir spätestens innerhalb von zwei Arbeitstagen eine Information mit einem Alternativtermin. Die Rechnung soll unter Angabe der Kostenstelle KS-410 ausgestellt werden.
+
+Mit freundlichen Grüßen
+Sebastian Lorenz
+
+Telefon (fiktive Testdaten): +49 000 0000004";llama3.1:8b;Bestellung;2026-11-12;hoch;Sebastian Lorenz, +49 000 0000004;Der Absender bestellt 18 kabelgebundene Headsets mit USB-Anschluss und Geräuschunterdrückung für den Kundenservice.;ok;103189;;2026-11-21 22:32:34.301807+01;
+8;48;kiprojektn8n@gmail.com;Bestellung von Headsets für den Kundenservice;2026-11-10 11:26:37+01;"Sehr geehrte Damen und Herren,
+
+hiermit bestellen wir 18 kabelgebundene Headsets mit USB-Anschluss und Geräuschunterdrückung. Die Geräte sollen mit Windows 11 kompatibel sein und über ein Mikrofon mit Stummschaltung verfügen. Bitte senden Sie uns vorab eine Auftragsbestätigung mit Einzel- und Gesamtpreis. Als Lieferadresse verwenden Sie bitte unseren Standort in Wiesbaden, Abteilung Kundenservice. Wir bitten um Lieferung bis zum 14. Dezember.
+
+Bitte teilen Sie uns mit, ob die Headsets einzeln verpackt oder gesammelt geliefert werden. Sollte der gewünschte Liefertermin nicht eingehalten werden können, benötigen wir spätestens innerhalb von zwei Arbeitstagen eine Information mit einem Alternativtermin. Die Rechnung soll unter Angabe der Kostenstelle KS-410 ausgestellt werden.
+
+Mit freundlichen Grüßen
+Sebastian Lorenz
+
+Telefon (fiktive Testdaten): +49 000 0000004";mistral:7b;Bestellung;2026-11-12;hoch;Sebastian Lorenz, +49 000 0000004;Der Absender bestellt 18 kabelgebundene Headsets mit USB-Anschluss und Geräuschunterdrückung.;ok;130686;;2026-11-21 23:49:50.580218+01;
+9;9;kiprojektn8n@gmail.com;Einladung zum Personalgespräch;2026-11-10 11:26:40+01;"Sehr geehrte Frau Yilmaz,
+
+wir möchten mit Ihnen ein Gespräch zu Ihrer aktuellen Aufgabenverteilung führen. Dafür reservieren wir zunächst Mittwoch, den 2. Dezember, um 14:30 Uhr. Das Gespräch findet im Besprechungsraum B-204 statt und wird etwa 30 Minuten dauern. Sollte der Termin für Sie nicht passen, melden Sie sich bitte bis Montag bei der Personalabteilung. Vielen Dank für Ihre Rückmeldung.
+
+Bitte bringen Sie, sofern vorhanden, eine kurze Übersicht zu Ihren derzeitigen Aufgaben und laufenden Projekten mit. Im Gespräch möchten wir außerdem mögliche Anpassungen der Zuständigkeiten und den dafür erforderlichen Unterstützungsbedarf besprechen. Die Gesprächsinhalte werden selbstverständlich vertraulich behandelt.
+
+Mit freundlichen Grüßen
+Petra Lang";llama3.1:8b;Termin;2026-11-16;mittel;Petra Lang;Der Absender kündigt ein Personalgespräch am 2. Dezember um 14:30 Uhr an, um Aufgabenverteilung und Unterstützungsbedarf zu besprechen.;ok;97347;;2026-11-21 22:34:11.811283+01;
+9;49;kiprojektn8n@gmail.com;Einladung zum Personalgespräch;2026-11-10 11:26:40+01;"Sehr geehrte Frau Yilmaz,
+
+wir möchten mit Ihnen ein Gespräch zu Ihrer aktuellen Aufgabenverteilung führen. Dafür reservieren wir zunächst Mittwoch, den 2. Dezember, um 14:30 Uhr. Das Gespräch findet im Besprechungsraum B-204 statt und wird etwa 30 Minuten dauern. Sollte der Termin für Sie nicht passen, melden Sie sich bitte bis Montag bei der Personalabteilung. Vielen Dank für Ihre Rückmeldung.
+
+Bitte bringen Sie, sofern vorhanden, eine kurze Übersicht zu Ihren derzeitigen Aufgaben und laufenden Projekten mit. Im Gespräch möchten wir außerdem mögliche Anpassungen der Zuständigkeiten und den dafür erforderlichen Unterstützungsbedarf besprechen. Die Gesprächsinhalte werden selbstverständlich vertraulich behandelt.
+
+Mit freundlichen Grüßen
+Petra Lang";mistral:7b;Termin;2026-11-16;mittel;Petra Lang;Einladung zum Personalgespräch mit Petra Lang am Mittwoch, den 2. Dezember, um 14:30 Uhr im Besprechungsraum B-204.;ok;120662;;2026-11-21 23:51:51.38955+01;
+10;10;kiprojektn8n@gmail.com;Terminvereinbarung für die Systemabnahme;2026-11-10 11:26:52+01;"Sehr geehrter Herr Hoffmann,
+
+wir möchten die finale Abnahme des neuen Systems mit Ihrem Projektteam durchführen. Als mögliche Termine schlagen wir den 9. oder 11. Dezember jeweils ab 10:00 Uhr vor. Für die Besprechung sollten etwa 90 Minuten eingeplant werden. Bitte bestätigen Sie einen der beiden Vorschläge oder nennen Sie eine passende Alternative. Die Agenda mit den offenen Prüfpunkten senden wir Ihnen vor dem Termin zu.
+
+Bitte stellen Sie sicher, dass die zuständigen technischen Ansprechpartner an der Abnahme teilnehmen können. Während des Termins werden wir die vereinbarten Funktionen anhand der Abnahmekriterien gemeinsam dokumentieren. Festgestellte Abweichungen werden mit Verantwortlichkeit und geplantem Erledigungstermin protokolliert.
+
+Mit freundlichen Grüßen
+David Wagner";llama3.1:8b;Termin;2026-12-09;niedrig;David Wagner;Der Absender kündigt an, die finale Abnahme des neuen Systems mit dem Projektteam durchzuführen und einen Termin zwischen dem 9. und 11. Dezember ab 10:00 Uhr zu vereinbaren.;ok;99807;;2026-11-21 22:35:51.939082+01;
+10;50;kiprojektn8n@gmail.com;Terminvereinbarung für die Systemabnahme;2026-11-10 11:26:52+01;"Sehr geehrter Herr Hoffmann,
+
+wir möchten die finale Abnahme des neuen Systems mit Ihrem Projektteam durchführen. Als mögliche Termine schlagen wir den 9. oder 11. Dezember jeweils ab 10:00 Uhr vor. Für die Besprechung sollten etwa 90 Minuten eingeplant werden. Bitte bestätigen Sie einen der beiden Vorschläge oder nennen Sie eine passende Alternative. Die Agenda mit den offenen Prüfpunkten senden wir Ihnen vor dem Termin zu.
+
+Bitte stellen Sie sicher, dass die zuständigen technischen Ansprechpartner an der Abnahme teilnehmen können. Während des Termins werden wir die vereinbarten Funktionen anhand der Abnahmekriterien gemeinsam dokumentieren. Festgestellte Abweichungen werden mit Verantwortlichkeit und geplantem Erledigungstermin protokolliert.
+
+Mit freundlichen Grüßen
+David Wagner";mistral:7b;Termin;2026-12-09;niedrig;David Wagner;Der Absender möchte die finale Abnahme des neuen Systems mit dem Projektteam durchführen und nennt zwei mögliche Termine.;ok;111953;;2026-11-21 23:53:43.465145+01;
+11;11;kiprojektn8n@gmail.com;Bestellung von Sicherheitswesten und Helmen;2026-11-10 11:26:54+01;"Sehr geehrte Damen und Herren,
+
+für unser Außendienstteam benötigen wir neue persönliche Schutzausrüstung. Wir bestellen hiermit zwölf Warnwesten in Größe L, acht Warnwesten in Größe XL und zehn Schutzhelme in Weiß. Bitte achten Sie auf die jeweils gültigen Sicherheitsnormen und legen Sie die Produktdatenblätter bei. Die Lieferung sollte möglichst bis zum 18. Dezember erfolgen. Bitte bestätigen Sie den Auftrag schriftlich.
+
+Bitte teilen Sie uns mit, falls einzelne Größen oder Modelle derzeit nicht verfügbar sind. In diesem Fall bitten wir vor einer Ersatzlieferung um eine kurze Abstimmung mit unserer Arbeitssicherheitsbeauftragten. Die Ware soll gesammelt an unsere zentrale Warenannahme geliefert werden.
+
+Mit freundlichen Grüßen
+Sabine Roth
+
+Telefon (fiktive Testdaten): +49 000 0000005";llama3.1:8b;Bestellung;2026-12-18;niedrig;Sabine Roth, +49 000 0000005;Der Absender bestellt zwölf Warnwesten in Größe L, acht Warnwesten in Größe XL und zehn Schutzhelme in Weiß für das Außendienstteam.;ok;108536;;2026-11-21 22:37:40.673793+01;
+11;51;kiprojektn8n@gmail.com;Bestellung von Sicherheitswesten und Helmen;2026-11-10 11:26:54+01;"Sehr geehrte Damen und Herren,
+
+für unser Außendienstteam benötigen wir neue persönliche Schutzausrüstung. Wir bestellen hiermit zwölf Warnwesten in Größe L, acht Warnwesten in Größe XL und zehn Schutzhelme in Weiß. Bitte achten Sie auf die jeweils gültigen Sicherheitsnormen und legen Sie die Produktdatenblätter bei. Die Lieferung sollte möglichst bis zum 18. Dezember erfolgen. Bitte bestätigen Sie den Auftrag schriftlich.
+
+Bitte teilen Sie uns mit, falls einzelne Größen oder Modelle derzeit nicht verfügbar sind. In diesem Fall bitten wir vor einer Ersatzlieferung um eine kurze Abstimmung mit unserer Arbeitssicherheitsbeauftragten. Die Ware soll gesammelt an unsere zentrale Warenannahme geliefert werden.
+
+Mit freundlichen Grüßen
+Sabine Roth
+
+Telefon (fiktive Testdaten): +49 000 0000005";mistral:7b;Bestellung;2026-12-18;niedrig;Sabine Roth, +49 000 0000005;Der Absender bestellt zwölf Warnwesten in Größe L, acht Warnwesten in Größe XL und zehn Schutzhelme in Weiß.;ok;135265;;2026-11-21 23:55:58.837942+01;
+12;12;kiprojektn8n@gmail.com;Beanstandung wegen verspäteter Lieferung;2026-11-10 11:26:57+01;"Sehr geehrte Damen und Herren,
+
+unsere Bestellung mit der Nummer 78451 hätte laut Auftragsbestätigung am Montag eintreffen sollen. Bis heute wurde die Ware jedoch nicht zugestellt. Dadurch verzögert sich ein bereits geplanter Arbeitsablauf in unserer Montage. Bitte prüfen Sie den Versandstatus und nennen Sie uns einen verbindlichen Liefertermin. Wir erwarten Ihre Rückmeldung möglichst innerhalb von 24 Stunden.
+
+Bitte informieren Sie uns auch darüber, ob die Ware das Versandlager bereits verlassen hat. Falls die Sendung verloren gegangen ist, erwarten wir einen Vorschlag für eine Ersatzlieferung ohne zusätzliche Kosten. Die entstandenen Verzögerungen müssen wir bei unserer weiteren Produktionsplanung berücksichtigen.
+
+Mit freundlichen Grüßen
+Claudia Maier";llama3.1:8b;Beschwerde;2026-11-11;hoch;Claudia Maier;Der Absender beschwert sich über die verspätete Lieferung der Bestellung 78451 und bittet um einen verbindlichen Liefertermin.;ok;92325;;2026-11-21 22:39:13.128905+01;
+12;52;kiprojektn8n@gmail.com;Beanstandung wegen verspäteter Lieferung;2026-11-10 11:26:57+01;"Sehr geehrte Damen und Herren,
+
+unsere Bestellung mit der Nummer 78451 hätte laut Auftragsbestätigung am Montag eintreffen sollen. Bis heute wurde die Ware jedoch nicht zugestellt. Dadurch verzögert sich ein bereits geplanter Arbeitsablauf in unserer Montage. Bitte prüfen Sie den Versandstatus und nennen Sie uns einen verbindlichen Liefertermin. Wir erwarten Ihre Rückmeldung möglichst innerhalb von 24 Stunden.
+
+Bitte informieren Sie uns auch darüber, ob die Ware das Versandlager bereits verlassen hat. Falls die Sendung verloren gegangen ist, erwarten wir einen Vorschlag für eine Ersatzlieferung ohne zusätzliche Kosten. Die entstandenen Verzögerungen müssen wir bei unserer weiteren Produktionsplanung berücksichtigen.
+
+Mit freundlichen Grüßen
+Claudia Maier";mistral:7b;Beschwerde;2026-11-11;hoch;Claudia Maier;Der Absender beschwert sich über die verspätete Lieferung der Bestellung mit der Nummer 78451.;ok;114516;;2026-11-21 23:57:53.464702+01;
+13;13;kiprojektn8n@gmail.com;Anfrage zur Wartung der Druckersysteme;2026-11-10 11:26:58+01;"Guten Tag,
+
+wir möchten für unsere drei Etagen einen regelmäßigen Wartungsservice einrichten. Bitte erstellen Sie uns ein Angebot für die Überprüfung der Druckersysteme einschließlich Reinigung und Funktionskontrolle. Teilen Sie uns bitte mit, welche Reaktionszeiten bei technischen Störungen gelten. Außerdem interessiert uns, ob Ersatzgeräte während einer Reparatur bereitgestellt werden können. Wir freuen uns auf Ihr Angebot.
+
+Bitte führen Sie in Ihrem Angebot die Kosten für Anfahrt, Arbeitszeit und eventuell benötigte Ersatzteile getrennt auf. Wir würden einen Wartungsvertrag mit einer festen jährlichen Laufzeit bevorzugen, sofern kurzfristige Störungseinsätze darin berücksichtigt werden können. Bitte nennen Sie außerdem mögliche Zeitfenster für einen ersten Vor-Ort-Termin.
+
+Freundliche Grüße
+Peter Braun
+
+Telefon (fiktive Testdaten): +49 000 0000006";llama3.1:8b;Anfrage;;mittel;Peter Braun, +49 000 0000006;Der Absender bittet um ein Angebot für die regelmäßige Wartung der Druckersysteme mit Überprüfung, Reinigung und Funktionskontrolle sowie Angaben zu Reaktionszeiten und Ersatzgeräten.;ok;109806;;2026-11-21 22:41:03.065557+01;
+13;53;kiprojektn8n@gmail.com;Anfrage zur Wartung der Druckersysteme;2026-11-10 11:26:58+01;"Guten Tag,
+
+wir möchten für unsere drei Etagen einen regelmäßigen Wartungsservice einrichten. Bitte erstellen Sie uns ein Angebot für die Überprüfung der Druckersysteme einschließlich Reinigung und Funktionskontrolle. Teilen Sie uns bitte mit, welche Reaktionszeiten bei technischen Störungen gelten. Außerdem interessiert uns, ob Ersatzgeräte während einer Reparatur bereitgestellt werden können. Wir freuen uns auf Ihr Angebot.
+
+Bitte führen Sie in Ihrem Angebot die Kosten für Anfahrt, Arbeitszeit und eventuell benötigte Ersatzteile getrennt auf. Wir würden einen Wartungsvertrag mit einer festen jährlichen Laufzeit bevorzugen, sofern kurzfristige Störungseinsätze darin berücksichtigt werden können. Bitte nennen Sie außerdem mögliche Zeitfenster für einen ersten Vor-Ort-Termin.
+
+Freundliche Grüße
+Peter Braun
+
+Telefon (fiktive Testdaten): +49 000 0000006";mistral:7b;Anfrage;;mittel;Peter Braun, +49 000 0000006;Der Absender bittet um ein Angebot für die Wartung der Druckersysteme einschließlich Reinigung und Funktionskontrolle.;ok;129330;;2026-11-22 00:00:02.995438+01;
+14;14;kiprojektn8n@gmail.com;Rückfrage zum Bewerbungsprozess;2026-11-10 11:27:00+01;"Sehr geehrte Frau Neumann,
+
+ich habe mich am 21. Oktober auf die ausgeschriebene Position im Projektmanagement beworben. Da ich bisher keine Eingangsbestätigung erhalten habe, möchte ich mich nach dem aktuellen Stand erkundigen. Können Sie mir mitteilen, ob meine Unterlagen vollständig eingegangen sind? Für eine kurze Information zum weiteren Ablauf wäre ich Ihnen dankbar. Vielen Dank für Ihre Zeit.
+
+Meine Bewerbungsunterlagen enthalten neben dem Lebenslauf auch ein Anschreiben und relevante Arbeitszeugnisse. Falls noch weitere Nachweise benötigt werden, reiche ich diese gerne kurzfristig nach. Über eine Information zum voraussichtlichen Zeitraum der nächsten Auswahlrunde würde ich mich ebenfalls freuen.
+
+Mit freundlichen Grüßen
+Nina Scholz";llama3.1:8b;Anfrage;;mittel;Nina Scholz;Der Absender bittet um eine Information zum aktuellen Stand der Bewerbung und fragt nach der Vollständigkeit der eingegangenen Unterlagen.;ok;85456;;2026-11-21 22:42:28.67235+01;
+14;54;kiprojektn8n@gmail.com;Rückfrage zum Bewerbungsprozess;2026-11-10 11:27:00+01;"Sehr geehrte Frau Neumann,
+
+ich habe mich am 21. Oktober auf die ausgeschriebene Position im Projektmanagement beworben. Da ich bisher keine Eingangsbestätigung erhalten habe, möchte ich mich nach dem aktuellen Stand erkundigen. Können Sie mir mitteilen, ob meine Unterlagen vollständig eingegangen sind? Für eine kurze Information zum weiteren Ablauf wäre ich Ihnen dankbar. Vielen Dank für Ihre Zeit.
+
+Meine Bewerbungsunterlagen enthalten neben dem Lebenslauf auch ein Anschreiben und relevante Arbeitszeugnisse. Falls noch weitere Nachweise benötigt werden, reiche ich diese gerne kurzfristig nach. Über eine Information zum voraussichtlichen Zeitraum der nächsten Auswahlrunde würde ich mich ebenfalls freuen.
+
+Mit freundlichen Grüßen
+Nina Scholz";mistral:7b;Anfrage;;mittel;Nina Scholz;Der Absender fragt nach dem aktuellen Stand seines Bewerbungsprozesses und bittet um Informationen zum weiteren Ablauf.;ok;111267;;2026-11-22 00:01:54.400656+01;
+15;15;kiprojektn8n@gmail.com;Bitte um technische Dokumentation zur Schnittstelle;2026-11-10 11:27:02+01;"Hallo Herr Fischer,
+
+wir integrieren Ihre Anwendung derzeit in unsere interne Systemlandschaft. Dafür benötigen unsere Entwickler die aktuelle Dokumentation der REST-Schnittstelle. Besonders wichtig sind uns Informationen zur Authentifizierung, zu möglichen Fehlermeldungen und zu den verfügbaren Endpunkten. Können Sie uns die Unterlagen oder einen Link zum Entwicklerportal zukommen lassen? Eine Rückmeldung in dieser Woche wäre ideal.
+
+Bitte berücksichtigen Sie nach Möglichkeit auch ein Beispiel für eine typische Anfrage und die dazugehörige Antwort. Unsere Entwickler möchten die Integration zunächst in einer Testumgebung umsetzen, bevor produktive Systeme angebunden werden. Falls für den Zugriff eine Freischaltung erforderlich ist, teilen Sie uns bitte die zuständigen Schritte mit.
+
+Viele Grüße
+Sophie Wagner";llama3.1:8b;Anfrage;;niedrig;Sophie Wagner;Der Absender bittet um die aktuelle technische Dokumentation der REST-Schnittstelle mit Informationen zur Authentifizierung, Fehlermeldungen und Endpunkten.;ok;90411;;2026-11-21 22:43:59.225956+01;
+15;55;kiprojektn8n@gmail.com;Bitte um technische Dokumentation zur Schnittstelle;2026-11-10 11:27:02+01;"Hallo Herr Fischer,
+
+wir integrieren Ihre Anwendung derzeit in unsere interne Systemlandschaft. Dafür benötigen unsere Entwickler die aktuelle Dokumentation der REST-Schnittstelle. Besonders wichtig sind uns Informationen zur Authentifizierung, zu möglichen Fehlermeldungen und zu den verfügbaren Endpunkten. Können Sie uns die Unterlagen oder einen Link zum Entwicklerportal zukommen lassen? Eine Rückmeldung in dieser Woche wäre ideal.
+
+Bitte berücksichtigen Sie nach Möglichkeit auch ein Beispiel für eine typische Anfrage und die dazugehörige Antwort. Unsere Entwickler möchten die Integration zunächst in einer Testumgebung umsetzen, bevor produktive Systeme angebunden werden. Falls für den Zugriff eine Freischaltung erforderlich ist, teilen Sie uns bitte die zuständigen Schritte mit.
+
+Viele Grüße
+Sophie Wagner";mistral:7b;Anfrage;;niedrig;Sophie Wagner;Der Absender bittet um technische Dokumentation zur Schnittstelle und fragt nach Informationen zur Authentifizierung, möglichen Fehlermeldungen und verfügbaren Endpunkten.;ok;120774;;2026-11-22 00:03:55.287871+01;
+16;16;kiprojektn8n@gmail.com;Rückfrage zu Ihrer Rechnung Nr. 2026-1847;2026-11-10 11:27:06+01;"Guten Tag Herr Schneider,
+
+bei der Prüfung Ihrer Rechnung ist uns eine Position aufgefallen, deren Berechnung wir nicht eindeutig nachvollziehen können. Es handelt sich um den ausgewiesenen Aufwand für die technische Einrichtung. Bitte senden Sie uns eine kurze Aufschlüsselung der enthaltenen Leistungen. Falls vorhanden, können Sie auch den entsprechenden Leistungsnachweis beifügen. Wir möchten den Vorgang zeitnah abschließen und freuen uns auf Ihre Erläuterung.
+
+Bitte prüfen Sie auch, ob die betreffende Position auf einer gesonderten Vereinbarung oder einem zusätzlichen Auftrag beruht. Bis zur Klärung möchten wir die Rechnung noch nicht zur Zahlung freigeben. Für eine eindeutige Zuordnung nennen Sie bitte die zugehörige Auftrags- oder Projektnummer.
+
+Freundliche Grüße
+Laura Becker";llama3.1:8b;Anfrage;;mittel;Laura Becker;Der Absender bittet um eine Aufschlüsselung der enthaltenen Leistungen für den ausgewiesenen Aufwand für die technische Einrichtung.;ok;91562;;2026-11-21 22:45:30.931802+01;
+16;56;kiprojektn8n@gmail.com;Rückfrage zu Ihrer Rechnung Nr. 2026-1847;2026-11-10 11:27:06+01;"Guten Tag Herr Schneider,
+
+bei der Prüfung Ihrer Rechnung ist uns eine Position aufgefallen, deren Berechnung wir nicht eindeutig nachvollziehen können. Es handelt sich um den ausgewiesenen Aufwand für die technische Einrichtung. Bitte senden Sie uns eine kurze Aufschlüsselung der enthaltenen Leistungen. Falls vorhanden, können Sie auch den entsprechenden Leistungsnachweis beifügen. Wir möchten den Vorgang zeitnah abschließen und freuen uns auf Ihre Erläuterung.
+
+Bitte prüfen Sie auch, ob die betreffende Position auf einer gesonderten Vereinbarung oder einem zusätzlichen Auftrag beruht. Bis zur Klärung möchten wir die Rechnung noch nicht zur Zahlung freigeben. Für eine eindeutige Zuordnung nennen Sie bitte die zugehörige Auftrags- oder Projektnummer.
+
+Freundliche Grüße
+Laura Becker";mistral:7b;Anfrage;;mittel;Laura Becker;Der Absender bittet um Erläuterung der Position der Rechnung Nr. 2026-1847, die Berechnung ist nicht eindeutig nachvollziehbar.;ok;119496;;2026-11-22 00:05:54.916759+01;
+17;17;kiprojektn8n@gmail.com;Anfrage zu aktuellen Lieferzeiten für Netzwerkkomponenten;2026-11-10 11:27:08+01;"Sehr geehrte Frau Müller,
+
+wir planen derzeit die Ausstattung eines neuen Bürostandorts und benötigen dafür mehrere Netzwerkkomponenten. Bitte teilen Sie uns mit, welche Modelle kurzfristig verfügbar sind. Besonders interessieren uns Switches mit 24 und 48 Ports sowie passende SFP-Module. Könnten Sie uns außerdem Ihre aktuellen Lieferzeiten und Staffelpreise nennen? Eine Rückmeldung bis kommenden Donnerstag wäre für unsere Planung hilfreich.
+
+Vielen Dank im Voraus.
+
+Bitte geben Sie bei den verfügbaren Modellen auch die jeweiligen Hersteller und Artikelnummern an. Für unsere interne Freigabe benötigen wir zusätzlich eine Einschätzung, ob die genannten Komponenten miteinander kompatibel sind. Falls einzelne Produkte eine längere Beschaffungszeit haben, können wir gegebenenfalls eine alternative Konfiguration prüfen.
+
+Mit freundlichen Grüßen
+Daniel Weber";llama3.1:8b;Anfrage;2026-11-12;hoch;Daniel Weber;Der Absender bittet um Informationen über verfügbare Netzwerkkomponenten, Lieferzeiten und Staffelpreise für die Ausstattung eines neuen Bürostandorts.;ok;96042;;2026-11-21 22:47:07.12841+01;
+17;57;kiprojektn8n@gmail.com;Anfrage zu aktuellen Lieferzeiten für Netzwerkkomponenten;2026-11-10 11:27:08+01;"Sehr geehrte Frau Müller,
+
+wir planen derzeit die Ausstattung eines neuen Bürostandorts und benötigen dafür mehrere Netzwerkkomponenten. Bitte teilen Sie uns mit, welche Modelle kurzfristig verfügbar sind. Besonders interessieren uns Switches mit 24 und 48 Ports sowie passende SFP-Module. Könnten Sie uns außerdem Ihre aktuellen Lieferzeiten und Staffelpreise nennen? Eine Rückmeldung bis kommenden Donnerstag wäre für unsere Planung hilfreich.
+
+Vielen Dank im Voraus.
+
+Bitte geben Sie bei den verfügbaren Modellen auch die jeweiligen Hersteller und Artikelnummern an. Für unsere interne Freigabe benötigen wir zusätzlich eine Einschätzung, ob die genannten Komponenten miteinander kompatibel sind. Falls einzelne Produkte eine längere Beschaffungszeit haben, können wir gegebenenfalls eine alternative Konfiguration prüfen.
+
+Mit freundlichen Grüßen
+Daniel Weber";mistral:7b;Anfrage;2026-11-12;hoch;Daniel Weber;Der Absender bittet um aktuelle Lieferzeiten für Netzwerkkomponenten, insbesondere Switches mit 24 und 48 Ports sowie passende SFP-Module, und fragt nach Staffelpreisen.;ok;132325;;2026-11-22 00:08:07.380613+01;
+18;18;kiprojektn8n@gmail.com;Invitation to participate in the employee survey;2026-11-10 11:27:19+01;"Dear Team Members,
+
+The Human Resources department is launching the annual employee survey next week. The survey covers workplace communication, professional development, and general working conditions. Participation is voluntary, and individual responses will be treated confidentially. Please submit your feedback by 18 December so that the results can be included in the January review. Your input will help us identify practical improvements.
+
+The questionnaire should take approximately ten minutes to complete. Employees who do not have access to the survey platform can request an alternative format from Human Resources. A summary of the findings will be shared with all departments after the review has been completed.
+
+Best regards,
+Lucas Scott, Human Resources";llama3.1:8b;Sonstiges;2026-12-18;niedrig;Lucas Scott;Der Absender kündigt die Durchführung des jährlichen Mitarbeiterumfrages an, die bis zum 18. Dezember abgeschlossen sein sollte.;ok;82530;;2026-11-21 22:48:29.794567+01;
+18;58;kiprojektn8n@gmail.com;Invitation to participate in the employee survey;2026-11-10 11:27:19+01;"Dear Team Members,
+
+The Human Resources department is launching the annual employee survey next week. The survey covers workplace communication, professional development, and general working conditions. Participation is voluntary, and individual responses will be treated confidentially. Please submit your feedback by 18 December so that the results can be included in the January review. Your input will help us identify practical improvements.
+
+The questionnaire should take approximately ten minutes to complete. Employees who do not have access to the survey platform can request an alternative format from Human Resources. A summary of the findings will be shared with all departments after the review has been completed.
+
+Best regards,
+Lucas Scott, Human Resources";mistral:7b;Sonstiges;2026-12-18;niedrig;Lucas Scott;Der Absender lädt alle Mitarbeiter zur jährlichen Mitarbeiterumfrage ein, die sich auf Arbeitskommunikation, berufliche Entwicklung und allgemeine Arbeitsbedingungen bezieht. Die Teilnahme ist freiwillig und individuelle Antworten werden vertraulich behandelt.;ok;126166;;2026-11-22 00:10:13.675872+01;
+19;19;kiprojektn8n@gmail.com;Planned maintenance of the internal network;2026-11-10 11:27:21+01;"Dear All,
+
+The IT department will perform scheduled network maintenance on Saturday, 12 December, from 7:00 a.m. to 11:00 a.m. During this period, access to several internal applications may be interrupted. Please save your work and log out of remote sessions before the maintenance begins. Critical systems will be checked immediately after the work is completed. We apologize for any inconvenience and appreciate your understanding.
+
+The maintenance window has been selected to minimize disruption to normal business activities. Employees working remotely should reconnect only after receiving confirmation that the services are available again. Please report any access problems after the maintenance to the IT service desk, including the time the issue occurred.
+
+Regards,
+Chloe Walker, IT Operations
+
+Telefon (fiktive Testdaten): +49 000 0000008";llama3.1:8b;Sonstiges;2026-12-12;hoch;Chloe Walker, +49 000 0000008;Der Absender kündigt eine geplante Wartung der internen Netzwerke am 12. Dezember von 7:00 bis 11:00 Uhr an, wodurch möglicherweise Zugriffe auf interne Anwendungen unterbrochen werden.;ok;107038;;2026-11-21 22:50:16.958484+01;
+19;59;kiprojektn8n@gmail.com;Planned maintenance of the internal network;2026-11-10 11:27:21+01;"Dear All,
+
+The IT department will perform scheduled network maintenance on Saturday, 12 December, from 7:00 a.m. to 11:00 a.m. During this period, access to several internal applications may be interrupted. Please save your work and log out of remote sessions before the maintenance begins. Critical systems will be checked immediately after the work is completed. We apologize for any inconvenience and appreciate your understanding.
+
+The maintenance window has been selected to minimize disruption to normal business activities. Employees working remotely should reconnect only after receiving confirmation that the services are available again. Please report any access problems after the maintenance to the IT service desk, including the time the issue occurred.
+
+Regards,
+Chloe Walker, IT Operations
+
+Telefon (fiktive Testdaten): +49 000 0000008";mistral:7b;Sonstiges;2026-12-12;hoch;Chloe Walker, +49 000 0000008;Der Absender kündigt eine geplante Netzwerkwartung am Samstag von 7:00 bis 11:00 Uhr an und bittet um Verständnis für mögliche Störungen.;ok;130058;;2026-11-22 00:12:23.846651+01;
+20;20;kiprojektn8n@gmail.com;Updated office access procedure;2026-11-10 11:27:25+01;"Dear Colleagues,
+
+Please note that the office access procedure will change from 1 December. All employees and visitors must use the main reception entrance during business hours. Temporary access cards should be returned to the reception desk before leaving the building. Department managers are responsible for informing external contractors about this update. The revised procedure is attached to the internal notice for your reference.
+
+Please check that your access card is working before the procedure changes. Visitors arriving outside normal business hours must follow the separate security instructions provided by their host. Questions about exceptions should be sent to Facilities Management before the end of November.
+
+Kind regards,
+Hannah Lewis, Facilities Management";llama3.1:8b;Sonstiges;2026-12-01;niedrig;Hannah Lewis;Der Absender informiert über eine Änderung der Bürozugangsvorschriften zum 1. Dezember.;ok;77903;;2026-11-21 22:51:35.017169+01;
+20;60;kiprojektn8n@gmail.com;Updated office access procedure;2026-11-10 11:27:25+01;"Dear Colleagues,
+
+Please note that the office access procedure will change from 1 December. All employees and visitors must use the main reception entrance during business hours. Temporary access cards should be returned to the reception desk before leaving the building. Department managers are responsible for informing external contractors about this update. The revised procedure is attached to the internal notice for your reference.
+
+Please check that your access card is working before the procedure changes. Visitors arriving outside normal business hours must follow the separate security instructions provided by their host. Questions about exceptions should be sent to Facilities Management before the end of November.
+
+Kind regards,
+Hannah Lewis, Facilities Management";mistral:7b;Sonstiges;2026-12-01;niedrig;Hannah Lewis;Der Absender informiert über eine Änderung des Bürozugangsvorgangs ab dem 1. Dezember und verlangt eine Überprüfung der Funktion der Zugangskarten.;ok;110617;;2026-11-22 00:14:14.602663+01;
+21;21;kiprojektn8n@gmail.com;Request for a short call about the service issue;2026-11-10 11:27:28+01;"Dear Support Team,
+
+We would appreciate a short call to discuss the service interruption reported under case number CS-8841. Our IT coordinator can join on Wednesday between 9:00 a.m. and noon. Please assign a technical contact who is familiar with the incident. We would like to understand the root cause and the corrective actions planned. Given the operational impact, confirmation within 24 hours would be appreciated.
+
+Please send us the names and roles of the participants who will join the call. We can share the incident timeline and relevant error messages in advance to make the discussion more productive. After the call, we would appreciate a written summary of the agreed actions and responsible contacts.
+
+Regards,
+Ethan Clark
+
+Telefon (fiktive Testdaten): +49 000 0000009";llama3.1:8b;Beschwerde;2026-11-11;hoch;Ethan Clark, +49 000 0000009;Der Absender beschwert sich über eine Serviceunterbrechung und bittet um eine kurze Besprechung, um die Ursache und geplante Maßnahmen zu klären.;ok;96728;;2026-11-21 22:53:11.890094+01;
+21;61;kiprojektn8n@gmail.com;Request for a short call about the service issue;2026-11-10 11:27:28+01;"Dear Support Team,
+
+We would appreciate a short call to discuss the service interruption reported under case number CS-8841. Our IT coordinator can join on Wednesday between 9:00 a.m. and noon. Please assign a technical contact who is familiar with the incident. We would like to understand the root cause and the corrective actions planned. Given the operational impact, confirmation within 24 hours would be appreciated.
+
+Please send us the names and roles of the participants who will join the call. We can share the incident timeline and relevant error messages in advance to make the discussion more productive. After the call, we would appreciate a written summary of the agreed actions and responsible contacts.
+
+Regards,
+Ethan Clark
+
+Telefon (fiktive Testdaten): +49 000 0000009";mistral:7b;Beschwerde;2026-11-11;hoch;Ethan Clark, +49 000 0000009;Der Absender bittet um einen Telefonanruf zur Diskussion über die Serviceunterbrechung unter Case-Nr. CS-8841.;ok;121366;;2026-11-22 00:16:16.101091+01;
+22;22;kiprojektn8n@gmail.com;Calendar invitation for the annual account review;2026-11-10 11:27:29+01;"Dear Mr. Smith,
+
+We would like to arrange our annual account review before the end of the year. During the meeting, we will discuss current service levels, upcoming requirements, and the commercial framework for 2027. Our available slots are 15 December at 10:00 a.m. and 16 December at 1:30 p.m. Please confirm your preferred date within the next two business days. We look forward to reviewing the results together.
+
+Please let us know if additional colleagues should be included in the invitation. We can also arrange a conference room at our office if an in-person meeting is more convenient for your team. The final agenda will be circulated once we have received your confirmation.
+
+Kind regards,
+Sophia Martin";llama3.1:8b;Termin;2026-11-12;hoch;Sophia Martin;Der Absender kündigt an, den jährlichen Rechnungsprüfungstermin vor dem Jahresende zu vereinbaren.;ok;80474;;2026-11-21 22:54:32.479243+01;
+22;62;kiprojektn8n@gmail.com;Calendar invitation for the annual account review;2026-11-10 11:27:29+01;"Dear Mr. Smith,
+
+We would like to arrange our annual account review before the end of the year. During the meeting, we will discuss current service levels, upcoming requirements, and the commercial framework for 2027. Our available slots are 15 December at 10:00 a.m. and 16 December at 1:30 p.m. Please confirm your preferred date within the next two business days. We look forward to reviewing the results together.
+
+Please let us know if additional colleagues should be included in the invitation. We can also arrange a conference room at our office if an in-person meeting is more convenient for your team. The final agenda will be circulated once we have received your confirmation.
+
+Kind regards,
+Sophia Martin";mistral:7b;Termin;2026-11-12;hoch;Sophia Martin;Der Absender bittet um eine Terminvereinbarung für die jährliche Kontenprüfung vor dem Ende des Jahres.;ok;102439;;2026-11-22 00:17:58.676312+01;
+23;23;kiprojektn8n@gmail.com;Rescheduling the onboarding session;2026-11-10 11:27:31+01;"Hello Ms. Taylor,
+
+Unfortunately, we need to reschedule the onboarding session planned for this Friday. A scheduling conflict has come up in the Human Resources team. We can offer Monday at 11:00 a.m. or Tuesday at 2:30 p.m. The session will last approximately 45 minutes and will take place online. Please let us know your preferred time as soon as possible.
+
+Please let us know if you require any documents or access credentials before the session. We will update the calendar invitation as soon as the new time has been agreed. If neither option is convenient, please suggest an alternative slot during the following week.
+
+Best regards,
+Daniel White";llama3.1:8b;Termin;2026-11-16;mittel;Daniel White;Der Absender kündigt an, den geplanten Einführungsseminartermin aufgrund eines Terminkonflikts im Personalwesen umzusetzen.;ok;81712;;2026-11-21 22:55:54.424906+01;
+23;63;kiprojektn8n@gmail.com;Rescheduling the onboarding session;2026-11-10 11:27:31+01;"Hello Ms. Taylor,
+
+Unfortunately, we need to reschedule the onboarding session planned for this Friday. A scheduling conflict has come up in the Human Resources team. We can offer Monday at 11:00 a.m. or Tuesday at 2:30 p.m. The session will last approximately 45 minutes and will take place online. Please let us know your preferred time as soon as possible.
+
+Please let us know if you require any documents or access credentials before the session. We will update the calendar invitation as soon as the new time has been agreed. If neither option is convenient, please suggest an alternative slot during the following week.
+
+Best regards,
+Daniel White";mistral:7b;Anfrage;2026-11-16;mittel;Daniel White;Der Absender bittet um einen neuen Termin für die Onboarding-Session am Freitag, da ein Konflikt in der Personalabteilung aufgetreten ist. Er gibt zwei Termine an: Montag um 11:00 Uhr oder Dienstag um 14:30 Uhr. Die Session sollte etwa 45 Minuten dauern und online stattfinden.;geprüft;136736;"{""datum"": ""2026-11-16"", ""kontakt"": ""Daniel White"", ""kategorie"": ""Anfrage"", ""geprueft_am"": ""2026-11-22T09:46:32.704Z"", ""entscheidung"": ""korrigiert"", ""dringlichkeit"": ""mittel"", ""zusammenfassung"": ""Der Absender kündigt an, den geplanten Einführungsseminartermin aufgrund eines Terminkonflikts im Personalwesen umzusetzen.""}";2026-11-22 00:20:15.56365+01;zusammenfassung_lang
+24;24;kiprojektn8n@gmail.com;Scheduling a technical consultation;2026-11-10 11:27:36+01;"Dear Ms. Wilson,
+
+Our engineering department would like to schedule a technical consultation with your specialists. We would like to discuss the interface requirements and the planned test environment. Would you be available on 9 December between 1:00 p.m. and 3:00 p.m.? A video call would be sufficient for this first discussion. Please confirm your availability by the end of the week.
+
+Please share any technical questions or relevant diagrams before the consultation. This will allow our specialists to prepare the appropriate test cases and identify any dependencies. We will send the video conference link after your availability has been confirmed.
+
+Best regards,
+James Miller";llama3.1:8b;Termin;2026-11-13;hoch;James Miller;Der Absender kündigt an, am 9. Dezember zwischen 13:00 und 15:00 Uhr eine technische Beratung mit Ihren Spezialisten zu vereinbaren.;ok;86716;;2026-11-21 22:57:21.293695+01;
+24;64;kiprojektn8n@gmail.com;Scheduling a technical consultation;2026-11-10 11:27:36+01;"Dear Ms. Wilson,
+
+Our engineering department would like to schedule a technical consultation with your specialists. We would like to discuss the interface requirements and the planned test environment. Would you be available on 9 December between 1:00 p.m. and 3:00 p.m.? A video call would be sufficient for this first discussion. Please confirm your availability by the end of the week.
+
+Please share any technical questions or relevant diagrams before the consultation. This will allow our specialists to prepare the appropriate test cases and identify any dependencies. We will send the video conference link after your availability has been confirmed.
+
+Best regards,
+James Miller";mistral:7b;Termin;2026-11-13;hoch;James Miller;Der Absender möchte ein technisches Gespräch mit den Spezialisten von Ms. Wilson am 9. Dezember zwischen 13:00 und 15:00 Uhr vereinbaren.;ok;107320;;2026-11-22 00:22:03.020448+01;
+25;25;kiprojektn8n@gmail.com;Abstimmung eines Gesprächstermins mit dem Einkauf;2026-11-10 11:27:37+01;"Sehr geehrte Frau Arnold,
+
+unser Einkaufsteam möchte die Konditionen für das kommende Geschäftsjahr mit Ihnen besprechen. Wir könnten Ihnen Dienstag, den 8. Dezember, um 11:00 Uhr oder Donnerstag, den 10. Dezember, um 15:00 Uhr anbieten. Das Gespräch kann gerne per Videokonferenz stattfinden. Bitte teilen Sie uns bis Mittwoch mit, welcher Termin für Sie passend ist. Wir senden Ihnen anschließend die Kalendereinladung.
+
+Bitte nehmen Sie nach Möglichkeit auch eine aktuelle Übersicht der laufenden Verträge und vereinbarten Rabatte mit in das Gespräch. Wir möchten offene Punkte dokumentieren und die nächsten Schritte für beide Seiten festlegen. Falls weitere Fachbereiche teilnehmen sollen, teilen Sie uns dies bitte vorab mit.
+
+Mit freundlichen Grüßen
+Melanie Schubert";llama3.1:8b;Termin;2026-11-11;hoch;Melanie Schubert;Der Absender bittet um Abstimmung eines Gesprächstermins mit dem Einkaufsteam am 8. oder 10. Dezember um 11:00 Uhr bzw. 15:00 Uhr.;ok;100380;;2026-11-21 22:59:01.830113+01;
+25;65;kiprojektn8n@gmail.com;Abstimmung eines Gesprächstermins mit dem Einkauf;2026-11-10 11:27:37+01;"Sehr geehrte Frau Arnold,
+
+unser Einkaufsteam möchte die Konditionen für das kommende Geschäftsjahr mit Ihnen besprechen. Wir könnten Ihnen Dienstag, den 8. Dezember, um 11:00 Uhr oder Donnerstag, den 10. Dezember, um 15:00 Uhr anbieten. Das Gespräch kann gerne per Videokonferenz stattfinden. Bitte teilen Sie uns bis Mittwoch mit, welcher Termin für Sie passend ist. Wir senden Ihnen anschließend die Kalendereinladung.
+
+Bitte nehmen Sie nach Möglichkeit auch eine aktuelle Übersicht der laufenden Verträge und vereinbarten Rabatte mit in das Gespräch. Wir möchten offene Punkte dokumentieren und die nächsten Schritte für beide Seiten festlegen. Falls weitere Fachbereiche teilnehmen sollen, teilen Sie uns dies bitte vorab mit.
+
+Mit freundlichen Grüßen
+Melanie Schubert";mistral:7b;Anfrage;2026-11-11;hoch;Melanie Schubert;Der Absender möchte mit dem Einkaufsteam die Konditionen für das kommende Geschäftsjahr besprechen und wartet auf eine Terminbestätigung.;ok;123640;;2026-11-22 00:24:06.805179+01;
+26;26;kiprojektn8n@gmail.com;Nachbestellung von Konferenzraumausstattung;2026-11-10 11:27:49+01;"Guten Tag,
+
+wir möchten unseren bestehenden Auftrag um vier Konferenzlautsprecher und zwei 4K-Webcams erweitern. Bitte prüfen Sie, ob die Produkte kurzfristig verfügbar sind. Die zusätzlichen Artikel sollen nach Möglichkeit zusammen mit der ursprünglichen Bestellung geliefert werden. Bitte bestätigen Sie die Erweiterung und weisen Sie den aktualisierten Gesamtbetrag aus. Vielen Dank für Ihre Unterstützung.
+
+Bitte nennen Sie uns auch die voraussichtlichen Versandkosten für die zusätzlichen Geräte. Sollte eine gemeinsame Lieferung den ursprünglichen Liefertermin verzögern, informieren Sie uns bitte vor der Auftragsbestätigung. Die Ergänzung soll unter derselben Bestellreferenz wie der bestehende Auftrag geführt werden.
+
+Freundliche Grüße
+Patrick Hesse";llama3.1:8b;Bestellung;;mittel;Patrick Hesse;Der Absender bestellt vier Konferenzlautsprecher und zwei 4K-Webcams zur Erweiterung eines bestehenden Auftrags.;ok;88363;;2026-11-21 23:00:30.321083+01;
+26;66;kiprojektn8n@gmail.com;Nachbestellung von Konferenzraumausstattung;2026-11-10 11:27:49+01;"Guten Tag,
+
+wir möchten unseren bestehenden Auftrag um vier Konferenzlautsprecher und zwei 4K-Webcams erweitern. Bitte prüfen Sie, ob die Produkte kurzfristig verfügbar sind. Die zusätzlichen Artikel sollen nach Möglichkeit zusammen mit der ursprünglichen Bestellung geliefert werden. Bitte bestätigen Sie die Erweiterung und weisen Sie den aktualisierten Gesamtbetrag aus. Vielen Dank für Ihre Unterstützung.
+
+Bitte nennen Sie uns auch die voraussichtlichen Versandkosten für die zusätzlichen Geräte. Sollte eine gemeinsame Lieferung den ursprünglichen Liefertermin verzögern, informieren Sie uns bitte vor der Auftragsbestätigung. Die Ergänzung soll unter derselben Bestellreferenz wie der bestehende Auftrag geführt werden.
+
+Freundliche Grüße
+Patrick Hesse";mistral:7b;Bestellung;;mittel;Patrick Hesse;Der Absender erweitert bestehenden Auftrag um Konferenzlautsprecher und 4K-Webcams.;ok;106191;;2026-11-22 00:25:53.117923+01;
+27;27;kiprojektn8n@gmail.com;Auftrag über Verbrauchsmaterial für das Lager;2026-11-10 11:27:52+01;"Guten Tag Frau Ebert,
+
+bitte liefern Sie uns 40 Rollen Stretchfolie, 25 Kartons Versandetiketten und 12 Packungen Sicherheitssiegel. Die bestellten Materialien sollen für unseren zentralen Lagerbereich verwendet werden. Bitte vermerken Sie die Kostenstelle LOG-220 auf allen Auftragsunterlagen. Falls eine Position nicht vollständig verfügbar ist, stimmen Sie eine Teillieferung bitte vorher mit uns ab. Vielen Dank für die Bearbeitung.
+
+Bitte bestätigen Sie außerdem, ob die genannten Mengen vollständig auf Lager sind. Die Anlieferung soll werktags zwischen 07:00 und 14:00 Uhr erfolgen, damit unser Lagerpersonal die Ware direkt prüfen kann. Bitte senden Sie uns nach dem Versand die Sendungsnummer zur weiteren Nachverfolgung.
+
+Freundliche Grüße
+Daniela Kranz
+
+Telefon (fiktive Testdaten): +49 000 0000011";llama3.1:8b;Bestellung;;niedrig;Daniela Kranz, +49 000 0000011;Der Absender bestellt 40 Rollen Stretchfolie, 25 Kartons Versandetiketten und 12 Packungen Sicherheitssiegel für den zentralen Lagerbereich.;ok;102374;;2026-11-21 23:02:12.829517+01;
+27;67;kiprojektn8n@gmail.com;Auftrag über Verbrauchsmaterial für das Lager;2026-11-10 11:27:52+01;"Guten Tag Frau Ebert,
+
+bitte liefern Sie uns 40 Rollen Stretchfolie, 25 Kartons Versandetiketten und 12 Packungen Sicherheitssiegel. Die bestellten Materialien sollen für unseren zentralen Lagerbereich verwendet werden. Bitte vermerken Sie die Kostenstelle LOG-220 auf allen Auftragsunterlagen. Falls eine Position nicht vollständig verfügbar ist, stimmen Sie eine Teillieferung bitte vorher mit uns ab. Vielen Dank für die Bearbeitung.
+
+Bitte bestätigen Sie außerdem, ob die genannten Mengen vollständig auf Lager sind. Die Anlieferung soll werktags zwischen 07:00 und 14:00 Uhr erfolgen, damit unser Lagerpersonal die Ware direkt prüfen kann. Bitte senden Sie uns nach dem Versand die Sendungsnummer zur weiteren Nachverfolgung.
+
+Freundliche Grüße
+Daniela Kranz
+
+Telefon (fiktive Testdaten): +49 000 0000011";mistral:7b;Bestellung;;niedrig;Daniela Kranz, +49 000 0000011;Der Absender bestellt 40 Rollen Stretchfolie, 25 Kartons Versandetiketten und 12 Packungen Sicherheitssiegel für den zentralen Lagerbereich.;ok;136309;;2026-11-22 00:28:09.539314+01;
+28;28;kiprojektn8n@gmail.com;Fehlende Unterlagen zur gelieferten Anlage;2026-11-10 11:27:54+01;"Guten Tag Herr Jäger,
+
+die gelieferte Anlage wurde ohne vollständige Betriebs- und Wartungsunterlagen übergeben. Insbesondere fehlen die Konformitätserklärung und der aktuelle Schaltplan. Ohne diese Dokumente können wir die Anlage nicht ordnungsgemäß in Betrieb nehmen. Bitte stellen Sie uns die fehlenden Unterlagen kurzfristig digital zur Verfügung. Wir bitten um Erledigung innerhalb der nächsten zwei Arbeitstage.
+
+Bitte bestätigen Sie uns kurz den Eingang dieser Anfrage und nennen Sie den Zeitpunkt, zu dem die Dokumente bereitgestellt werden. Die Unterlagen müssen eindeutig der Seriennummer der gelieferten Anlage zugeordnet sein. Sollte ein Dokument noch erstellt werden müssen, erwarten wir eine entsprechende Information innerhalb derselben Frist.
+
+Freundliche Grüße
+Miriam Engel";llama3.1:8b;Beschwerde;2026-11-12;hoch;Miriam Engel;Der Absender beschwert sich über die fehlenden Unterlagen zur gelieferten Anlage, insbesondere die Konformitätserklärung und den aktuellen Schaltplan.;ok;93126;;2026-11-21 23:03:46.078541+01;
+28;68;kiprojektn8n@gmail.com;Fehlende Unterlagen zur gelieferten Anlage;2026-11-10 11:27:54+01;"Guten Tag Herr Jäger,
+
+die gelieferte Anlage wurde ohne vollständige Betriebs- und Wartungsunterlagen übergeben. Insbesondere fehlen die Konformitätserklärung und der aktuelle Schaltplan. Ohne diese Dokumente können wir die Anlage nicht ordnungsgemäß in Betrieb nehmen. Bitte stellen Sie uns die fehlenden Unterlagen kurzfristig digital zur Verfügung. Wir bitten um Erledigung innerhalb der nächsten zwei Arbeitstage.
+
+Bitte bestätigen Sie uns kurz den Eingang dieser Anfrage und nennen Sie den Zeitpunkt, zu dem die Dokumente bereitgestellt werden. Die Unterlagen müssen eindeutig der Seriennummer der gelieferten Anlage zugeordnet sein. Sollte ein Dokument noch erstellt werden müssen, erwarten wir eine entsprechende Information innerhalb derselben Frist.
+
+Freundliche Grüße
+Miriam Engel";mistral:7b;Anfrage;2026-11-12;hoch;Miriam Engel;Der Absender bittet um die fehlenden Unterlagen zur gelieferten Anlage.;ok;105887;;2026-11-22 00:29:55.543135+01;
+29;29;kiprojektn8n@gmail.com;Reklamation wegen wiederholter Terminverschiebung;2026-11-10 11:27:56+01;"Sehr geehrte Frau Dietrich,
+
+der vereinbarte Installationstermin wurde nun bereits zum dritten Mal verschoben. Dadurch mussten wir unsere internen Ressourcen mehrfach neu einplanen. Eine verlässliche Projektplanung ist unter diesen Umständen kaum möglich. Bitte nennen Sie uns einen verbindlichen Termin, der von Ihrem Montageteam eingehalten werden kann. Sollte dies nicht möglich sein, müssen wir eine alternative Lösung prüfen.
+
+Bitte berücksichtigen Sie, dass unser Montageteam und die betroffenen Fachabteilungen bereits mehrfach eingeplant wurden. Wir benötigen daher eine schriftliche Terminbestätigung einschließlich der vorgesehenen Dauer und der erforderlichen Vorbereitungen. Weitere Verschiebungen können wir nur nach vorheriger Abstimmung akzeptieren.
+
+Mit freundlichen Grüßen
+Frank Sommer";llama3.1:8b;Beschwerde;;mittel;Frank Sommer;Der Absender beschwert sich über wiederholte Terminverschiebungen, die eine verlässliche Projektplanung unmöglich machen.;ok;92576;;2026-11-21 23:05:18.782913+01;
+29;69;kiprojektn8n@gmail.com;Reklamation wegen wiederholter Terminverschiebung;2026-11-10 11:27:56+01;"Sehr geehrte Frau Dietrich,
+
+der vereinbarte Installationstermin wurde nun bereits zum dritten Mal verschoben. Dadurch mussten wir unsere internen Ressourcen mehrfach neu einplanen. Eine verlässliche Projektplanung ist unter diesen Umständen kaum möglich. Bitte nennen Sie uns einen verbindlichen Termin, der von Ihrem Montageteam eingehalten werden kann. Sollte dies nicht möglich sein, müssen wir eine alternative Lösung prüfen.
+
+Bitte berücksichtigen Sie, dass unser Montageteam und die betroffenen Fachabteilungen bereits mehrfach eingeplant wurden. Wir benötigen daher eine schriftliche Terminbestätigung einschließlich der vorgesehenen Dauer und der erforderlichen Vorbereitungen. Weitere Verschiebungen können wir nur nach vorheriger Abstimmung akzeptieren.
+
+Mit freundlichen Grüßen
+Frank Sommer";mistral:7b;Beschwerde;;mittel;Frank Sommer;Der Absender beschwert sich über wiederholte Terminverschiebungen und fordert eine verbindliche Bestätigung.;ok;105715;;2026-11-22 00:31:41.401705+01;
+30;30;kiprojektn8n@gmail.com;Fehlerhafte Angaben im Wartungsprotokoll;2026-11-10 11:27:58+01;"Sehr geehrter Herr Seifert,
+
+das Wartungsprotokoll vom 27. Oktober enthält aus unserer Sicht mehrere unzutreffende Angaben. Die aufgeführten Prüfungen wurden teilweise nicht durchgeführt, obwohl sie als abgeschlossen markiert sind. Wir benötigen ein korrektes Protokoll für unsere interne Dokumentation. Bitte gleichen Sie die Einträge mit dem Einsatzbericht ab und senden Sie uns eine überarbeitete Fassung. Die korrigierte Version sollte uns spätestens am Freitag vorliegen.
+
+Bitte kennzeichnen Sie alle geänderten Einträge, damit die Abweichungen zur bisherigen Fassung nachvollziehbar bleiben. Falls einzelne Prüfungen tatsächlich nicht durchgeführt wurden, muss dies im überarbeiteten Protokoll ausdrücklich vermerkt werden. Für Rückfragen steht Ihnen unser technischer Ansprechpartner zur Verfügung.
+
+Mit freundlichen Grüßen
+Anja Busch
+
+Telefon (fiktive Testdaten): +49 000 0000012";llama3.1:8b;Beschwerde;2026-11-13;hoch;Anja Busch, +49 000 0000012;Der Absender beschwert sich über unzutreffende Angaben im Wartungsprotokoll vom 27. Oktober, die korrekte Version sollte spätestens am Freitag vorliegen.;ok;122914;;2026-11-21 23:07:21.877455+01;
+30;70;kiprojektn8n@gmail.com;Fehlerhafte Angaben im Wartungsprotokoll;2026-11-10 11:27:58+01;"Sehr geehrter Herr Seifert,
+
+das Wartungsprotokoll vom 27. Oktober enthält aus unserer Sicht mehrere unzutreffende Angaben. Die aufgeführten Prüfungen wurden teilweise nicht durchgeführt, obwohl sie als abgeschlossen markiert sind. Wir benötigen ein korrektes Protokoll für unsere interne Dokumentation. Bitte gleichen Sie die Einträge mit dem Einsatzbericht ab und senden Sie uns eine überarbeitete Fassung. Die korrigierte Version sollte uns spätestens am Freitag vorliegen.
+
+Bitte kennzeichnen Sie alle geänderten Einträge, damit die Abweichungen zur bisherigen Fassung nachvollziehbar bleiben. Falls einzelne Prüfungen tatsächlich nicht durchgeführt wurden, muss dies im überarbeiteten Protokoll ausdrücklich vermerkt werden. Für Rückfragen steht Ihnen unser technischer Ansprechpartner zur Verfügung.
+
+Mit freundlichen Grüßen
+Anja Busch
+
+Telefon (fiktive Testdaten): +49 000 0000012";mistral:7b;Sonstiges;2026-11-13;hoch;Anja Busch, +49 000 0000012;Der Absender korrigiert unzutreffende Angaben im Wartungsprotokoll vom 27. Oktober und bittet um eine überarbeitete Fassung.;ok;142930;;2026-11-22 00:34:04.484089+01;
+31;31;kiprojektn8n@gmail.com;Falsche Artikel im gelieferten Paket;2026-11-10 11:28:01+01;"Sehr geehrte Damen und Herren,
+
+bei der Kontrolle der heutigen Lieferung haben wir festgestellt, dass zwei Artikel nicht mit unserem Auftrag übereinstimmen. Statt der bestellten Adapter wurden andere Modelle geliefert. Die Verpackung und der Lieferschein weisen ebenfalls unterschiedliche Artikelnummern aus. Bitte organisieren Sie die Abholung der falschen Ware und senden Sie die korrekten Artikel schnellstmöglich nach. Wir bitten um eine schriftliche Bestätigung der weiteren Vorgehensweise.
+
+Die betroffenen Artikel haben wir bis zur Klärung separat gelagert und nicht verwendet. Bitte senden Sie uns ein Rücksendeetikett und teilen Sie mit, ob die Abholung durch Ihren Paketdienst erfolgt. Wir benötigen die korrekte Ware spätestens bis zum Ende der kommenden Woche.
+
+Mit freundlichen Grüßen
+Elke Zimmermann";llama3.1:8b;Beschwerde;2026-11-20;mittel;Elke Zimmermann;Der Absender beschwert sich über die falschen Artikel im gelieferten Paket und bittet um Abholung und schnelle Lieferung der korrekten Artikel.;ok;104380;;2026-11-21 23:09:06.459295+01;
+31;71;kiprojektn8n@gmail.com;Falsche Artikel im gelieferten Paket;2026-11-10 11:28:01+01;"Sehr geehrte Damen und Herren,
+
+bei der Kontrolle der heutigen Lieferung haben wir festgestellt, dass zwei Artikel nicht mit unserem Auftrag übereinstimmen. Statt der bestellten Adapter wurden andere Modelle geliefert. Die Verpackung und der Lieferschein weisen ebenfalls unterschiedliche Artikelnummern aus. Bitte organisieren Sie die Abholung der falschen Ware und senden Sie die korrekten Artikel schnellstmöglich nach. Wir bitten um eine schriftliche Bestätigung der weiteren Vorgehensweise.
+
+Die betroffenen Artikel haben wir bis zur Klärung separat gelagert und nicht verwendet. Bitte senden Sie uns ein Rücksendeetikett und teilen Sie mit, ob die Abholung durch Ihren Paketdienst erfolgt. Wir benötigen die korrekte Ware spätestens bis zum Ende der kommenden Woche.
+
+Mit freundlichen Grüßen
+Elke Zimmermann";mistral:7b;Beschwerde;2026-11-20;mittel;Elke Zimmermann;Der Absender beschwert sich über falsche Artikel in der gelieferten Paket.;geprüft;110425;"{""datum"": ""2026-11-20"", ""kontakt"": ""Elke Zimmermann"", ""kategorie"": ""Beschwerde"", ""geprueft_am"": ""2026-11-22T09:49:34.320Z"", ""entscheidung"": ""korrigiert"", ""dringlichkeit"": ""mittel"", ""zusammenfassung"": ""Der Absender beanstandet falsch gelieferte Adapter und fordert Rückholung sowie Ersatzware bis Ende der kommenden Woche.""}";2026-11-22 00:35:55.027145+01;zusammenfassung_betreff
+32;32;kiprojektn8n@gmail.com;Anfrage zur Verfügbarkeit eines Besprechungsraums;2026-11-10 11:28:03+01;"Sehr geehrtes Facility-Management-Team,
+
+für eine interne Projektveranstaltung suchen wir einen Raum für ungefähr 18 Personen. Der Raum sollte über einen Bildschirm, eine Videokonferenzanlage und eine Tafel verfügen. Geplant ist die Nutzung am 15. Dezember von 09:00 bis 13:00 Uhr. Bitte teilen Sie uns mit, ob ein geeigneter Raum verfügbar ist und welche Buchungsregeln gelten. Vielen Dank für Ihre Rückmeldung.
+
+Bitte nennen Sie uns auch die Kosten für die Nutzung des Raums sowie mögliche Stornierungsbedingungen. Falls der Raum bereits reserviert ist, wären wir an einem vergleichbaren Ersatzraum im selben Gebäude interessiert. Eine vorläufige Reservierung bis zur internen Freigabe wäre für uns hilfreich.
+
+Mit freundlichen Grüßen
+Tobias Werner";llama3.1:8b;Anfrage;2026-12-15;niedrig;Tobias Werner;Der Absender bittet um eine Bestätigung der Verfügbarkeit eines geeigneten Besprechungsraums für eine interne Projektveranstaltung am 15. Dezember von 09:00 bis 13:00 Uhr.;ok;116356;;2026-11-21 23:11:02.966482+01;
+32;72;kiprojektn8n@gmail.com;Anfrage zur Verfügbarkeit eines Besprechungsraums;2026-11-10 11:28:03+01;"Sehr geehrtes Facility-Management-Team,
+
+für eine interne Projektveranstaltung suchen wir einen Raum für ungefähr 18 Personen. Der Raum sollte über einen Bildschirm, eine Videokonferenzanlage und eine Tafel verfügen. Geplant ist die Nutzung am 15. Dezember von 09:00 bis 13:00 Uhr. Bitte teilen Sie uns mit, ob ein geeigneter Raum verfügbar ist und welche Buchungsregeln gelten. Vielen Dank für Ihre Rückmeldung.
+
+Bitte nennen Sie uns auch die Kosten für die Nutzung des Raums sowie mögliche Stornierungsbedingungen. Falls der Raum bereits reserviert ist, wären wir an einem vergleichbaren Ersatzraum im selben Gebäude interessiert. Eine vorläufige Reservierung bis zur internen Freigabe wäre für uns hilfreich.
+
+Mit freundlichen Grüßen
+Tobias Werner";mistral:7b;Anfrage;2026-12-15;niedrig;Tobias Werner;Der Absender sucht einen Raum für 18 Personen mit Bildschirm, Videokonferenzanlage und Tafel für eine interne Projektveranstaltung am 15. Dezember von 09:00 bis 13:00 Uhr.;ok;136467;;2026-11-22 00:38:11.641048+01;
+33;33;kiprojektn8n@gmail.com;Klärung der Voraussetzungen für eine Lieferantenregistrierung;2026-11-10 11:28:05+01;"Guten Tag Herr Albrecht,
+
+wir möchten Ihr Unternehmen als neuen Lieferanten in unserem Einkaufssystem anlegen. Dafür benötigen wir einige Angaben zu Ihrem Unternehmen und Ihren Zahlungsbedingungen. Bitte senden Sie uns Ihre aktuelle Bankverbindung, die Umsatzsteuer-Identifikationsnummer und eine Kontaktadresse für Bestellungen. Teilen Sie uns bitte auch mit, ob Sie elektronische Rechnungen unterstützen. Vielen Dank für Ihre Unterstützung.
+
+Bitte teilen Sie uns außerdem mit, ob Sie ein ausgefülltes Lieferantenstammdatenblatt oder weitere Nachweise benötigen. Unsere Einkaufsabteilung prüft die Angaben vor der endgültigen Freigabe im System. Sobald alle Informationen vorliegen, möchten wir die Registrierung innerhalb von fünf Arbeitstagen abschließen.
+
+Freundliche Grüße
+Birgit Fuchs
+
+Telefon (fiktive Testdaten): +49 000 0000013";llama3.1:8b;Anfrage;;niedrig;Birgit Fuchs, +49 000 0000013;Der Absender bittet um Angaben zu Ihrem Unternehmen und Ihren Zahlungsbedingungen für die Lieferantenregistrierung.;ok;106686;;2026-11-21 23:12:49.813167+01;
+33;73;kiprojektn8n@gmail.com;Klärung der Voraussetzungen für eine Lieferantenregistrierung;2026-11-10 11:28:05+01;"Guten Tag Herr Albrecht,
+
+wir möchten Ihr Unternehmen als neuen Lieferanten in unserem Einkaufssystem anlegen. Dafür benötigen wir einige Angaben zu Ihrem Unternehmen und Ihren Zahlungsbedingungen. Bitte senden Sie uns Ihre aktuelle Bankverbindung, die Umsatzsteuer-Identifikationsnummer und eine Kontaktadresse für Bestellungen. Teilen Sie uns bitte auch mit, ob Sie elektronische Rechnungen unterstützen. Vielen Dank für Ihre Unterstützung.
+
+Bitte teilen Sie uns außerdem mit, ob Sie ein ausgefülltes Lieferantenstammdatenblatt oder weitere Nachweise benötigen. Unsere Einkaufsabteilung prüft die Angaben vor der endgültigen Freigabe im System. Sobald alle Informationen vorliegen, möchten wir die Registrierung innerhalb von fünf Arbeitstagen abschließen.
+
+Freundliche Grüße
+Birgit Fuchs
+
+Telefon (fiktive Testdaten): +49 000 0000013";mistral:7b;Anfrage;;niedrig;Birgit Fuchs, +49 000 0000013;Der Absender bittet um Unternehmens- und Zahlungsdaten zur Lieferantenregistrierung.;ok;123018;;2026-11-22 00:40:14.80717+01;
+34;34;kiprojektn8n@gmail.com;Bestellung von Catering für die Mitarbeiterschulung;2026-11-10 11:28:18+01;"Guten Tag Frau Seidel,
+
+für unsere interne Schulung am 10. Dezember möchten wir Catering für 24 Personen bestellen. Bitte planen Sie belegte Brötchen, eine vegetarische Auswahl, Obst und alkoholfreie Getränke ein. Drei Teilnehmende haben angegeben, dass sie glutenfreie Speisen benötigen. Die Lieferung sollte spätestens um 08:30 Uhr am Empfang eintreffen. Bitte senden Sie uns eine Bestätigung mit dem Gesamtpreis.
+
+Bitte kennzeichnen Sie die glutenfreien Speisen deutlich und verpacken Sie diese getrennt von den übrigen Produkten. Geschirr, Servietten und eine übersichtliche Kennzeichnung der Speisen sollten ebenfalls im Angebot berücksichtigt werden. Falls sich die Personenzahl ändert, informieren wir Sie spätestens drei Arbeitstage vor der Veranstaltung.
+
+Viele Grüße
+Franziska Bauer
+
+Telefon (fiktive Testdaten): +49 000 0000014";llama3.1:8b;Bestellung;2026-12-10;niedrig;Franziska Bauer, +49 000 0000014;Der Absender bestellt Catering für 24 Personen für die interne Schulung am 10. Dezember mit belegten Brötchen, vegetarischer Auswahl, Obst und alkoholfreien Getränken.;ok;123663;;2026-11-21 23:14:53.62112+01;
+34;74;kiprojektn8n@gmail.com;Bestellung von Catering für die Mitarbeiterschulung;2026-11-10 11:28:18+01;"Guten Tag Frau Seidel,
+
+für unsere interne Schulung am 10. Dezember möchten wir Catering für 24 Personen bestellen. Bitte planen Sie belegte Brötchen, eine vegetarische Auswahl, Obst und alkoholfreie Getränke ein. Drei Teilnehmende haben angegeben, dass sie glutenfreie Speisen benötigen. Die Lieferung sollte spätestens um 08:30 Uhr am Empfang eintreffen. Bitte senden Sie uns eine Bestätigung mit dem Gesamtpreis.
+
+Bitte kennzeichnen Sie die glutenfreien Speisen deutlich und verpacken Sie diese getrennt von den übrigen Produkten. Geschirr, Servietten und eine übersichtliche Kennzeichnung der Speisen sollten ebenfalls im Angebot berücksichtigt werden. Falls sich die Personenzahl ändert, informieren wir Sie spätestens drei Arbeitstage vor der Veranstaltung.
+
+Viele Grüße
+Franziska Bauer
+
+Telefon (fiktive Testdaten): +49 000 0000014";mistral:7b;Bestellung;2026-12-10;niedrig;Franziska Bauer, +49 000 0000014;Bestellung von Catering für 24 Personen mit Brötchen, vegetarischer Auswahl, Obst und alkoholfreien Getränken für die interne Schulung am 10. Dezember.;ok;140889;;2026-11-22 00:42:35.837154+01;
+35;35;kiprojektn8n@gmail.com;Nachbestellung von Ersatzteilen;2026-11-10 11:28:20+01;"Sehr geehrter Herr Brandt,
+
+wir möchten die Ersatzteile aus unserem letzten Auftrag erneut bestellen. Benötigt werden 25 Anschlusskabel des Typs AX-14 sowie 15 Netzteile des Typs PS-220. Bitte verwenden Sie nach Möglichkeit dieselben Artikelnummern und Konditionen wie bei der vorherigen Lieferung. Falls einzelne Positionen nicht verfügbar sind, informieren Sie uns bitte vorab. Vielen Dank für die zügige Bearbeitung.
+
+Bitte nennen Sie uns den aktuellen Stückpreis sowie die voraussichtliche Lieferzeit für beide Positionen. Die Ersatzteile werden für eine geplante Wartung benötigt und sollten daher möglichst gemeinsam eintreffen. Bitte geben Sie auf der Auftragsbestätigung die Referenz des vorherigen Auftrags an.
+
+Mit freundlichen Grüßen
+Michael Schuster";llama3.1:8b;Bestellung;;niedrig;Michael Schuster;Der Absender bestellt Ersatzteile für eine geplante Wartung, darunter 25 Anschlusskabel und 15 Netzteile, mit den gleichen Artikelnummern und Konditionen wie vorher.;ok;110423;;2026-11-21 23:16:44.185773+01;
+35;75;kiprojektn8n@gmail.com;Nachbestellung von Ersatzteilen;2026-11-10 11:28:20+01;"Sehr geehrter Herr Brandt,
+
+wir möchten die Ersatzteile aus unserem letzten Auftrag erneut bestellen. Benötigt werden 25 Anschlusskabel des Typs AX-14 sowie 15 Netzteile des Typs PS-220. Bitte verwenden Sie nach Möglichkeit dieselben Artikelnummern und Konditionen wie bei der vorherigen Lieferung. Falls einzelne Positionen nicht verfügbar sind, informieren Sie uns bitte vorab. Vielen Dank für die zügige Bearbeitung.
+
+Bitte nennen Sie uns den aktuellen Stückpreis sowie die voraussichtliche Lieferzeit für beide Positionen. Die Ersatzteile werden für eine geplante Wartung benötigt und sollten daher möglichst gemeinsam eintreffen. Bitte geben Sie auf der Auftragsbestätigung die Referenz des vorherigen Auftrags an.
+
+Mit freundlichen Grüßen
+Michael Schuster";mistral:7b;Bestellung;;niedrig;Michael Schuster;Der Absender bestellt 25 Stück Anschlusskabel des Typs AX-14 und 15 Stück Netzteile des Typs PS-220.;ok;113474;;2026-11-22 00:44:29.425499+01;
+36;36;kiprojektn8n@gmail.com;Auftrag für zusätzliche Monitore;2026-11-10 11:28:23+01;"Guten Tag,
+
+wir möchten unseren Auftrag um weitere Monitore ergänzen. Bitte liefern Sie zusätzlich acht Geräte mit einer Bildschirmgröße von 27 Zoll und höhenverstellbarem Standfuß. Die technischen Anforderungen entsprechen dem bereits bestätigten Angebot 26-441. Bitte prüfen Sie, ob die zusätzlichen Geräte gemeinsam mit der bestehenden Bestellung versendet werden können. Senden Sie uns vor der Auslieferung eine aktualisierte Auftragsbestätigung.
+
+Bitte teilen Sie uns mit, ob sich durch die Erweiterung der Liefertermin oder die vereinbarten Versandkosten ändern. Die Monitore müssen vor der Auslieferung auf sichtbare Transportschäden geprüft werden. Bitte informieren Sie unsere zuständige Kontaktperson, sobald die Ware versandbereit ist.
+
+Freundliche Grüße
+Jan Keller";llama3.1:8b;Bestellung;;niedrig;Jan Keller;Der Absender bestellt acht zusätzliche Monitore mit 27-Zoll-Bildschirmgröße und höhenverstellbarem Standfuß, die gemeinsam mit der bestehenden Bestellung geliefert werden können.;ok;107123;;2026-11-21 23:18:31.461006+01;
+36;76;kiprojektn8n@gmail.com;Auftrag für zusätzliche Monitore;2026-11-10 11:28:23+01;"Guten Tag,
+
+wir möchten unseren Auftrag um weitere Monitore ergänzen. Bitte liefern Sie zusätzlich acht Geräte mit einer Bildschirmgröße von 27 Zoll und höhenverstellbarem Standfuß. Die technischen Anforderungen entsprechen dem bereits bestätigten Angebot 26-441. Bitte prüfen Sie, ob die zusätzlichen Geräte gemeinsam mit der bestehenden Bestellung versendet werden können. Senden Sie uns vor der Auslieferung eine aktualisierte Auftragsbestätigung.
+
+Bitte teilen Sie uns mit, ob sich durch die Erweiterung der Liefertermin oder die vereinbarten Versandkosten ändern. Die Monitore müssen vor der Auslieferung auf sichtbare Transportschäden geprüft werden. Bitte informieren Sie unsere zuständige Kontaktperson, sobald die Ware versandbereit ist.
+
+Freundliche Grüße
+Jan Keller";mistral:7b;Bestellung;;niedrig;Jan Keller;Der Absender erweitert den Auftrag um acht Monitore mit 27 Zoll und höhenverstellbarem Standfuß.;ok;110713;;2026-11-22 00:46:20.270077+01;
+37;37;kiprojektn8n@gmail.com;Unzureichende Reinigung der Büroräume;2026-11-10 11:28:27+01;"Sehr geehrte Damen und Herren,
+
+bei der gestrigen Kontrolle unserer Büroräume mussten wir feststellen, dass mehrere Bereiche nicht gereinigt wurden. Besonders betroffen waren die Besprechungsräume und die Küche im zweiten Obergeschoss. Dieser Zustand entspricht nicht der vereinbarten Serviceleistung. Bitte sprechen Sie mit dem zuständigen Reinigungsteam und veranlassen Sie eine Nachbesserung. Wir erwarten, dass die vereinbarte Qualität künftig zuverlässig eingehalten wird.
+
+Bitte lassen Sie insbesondere die genannten Räume noch einmal gründlich reinigen und kontrollieren. Wir bitten um eine Rückmeldung, wann die Nachbesserung durchgeführt wird und wer die Kontrolle vor Ort übernimmt. Außerdem erwarten wir eine kurze Erklärung, wie ähnliche Versäumnisse künftig vermieden werden sollen.
+
+Mit freundlichen Grüßen
+Oliver Braun";llama3.1:8b;Beschwerde;;mittel;Oliver Braun;Der Absender beschwert sich über die unzureichende Reinigung der Büroräume und bittet um Nachbesserung.;ok;100638;;2026-11-21 23:20:12.287669+01;
+37;77;kiprojektn8n@gmail.com;Unzureichende Reinigung der Büroräume;2026-11-10 11:28:27+01;"Sehr geehrte Damen und Herren,
+
+bei der gestrigen Kontrolle unserer Büroräume mussten wir feststellen, dass mehrere Bereiche nicht gereinigt wurden. Besonders betroffen waren die Besprechungsräume und die Küche im zweiten Obergeschoss. Dieser Zustand entspricht nicht der vereinbarten Serviceleistung. Bitte sprechen Sie mit dem zuständigen Reinigungsteam und veranlassen Sie eine Nachbesserung. Wir erwarten, dass die vereinbarte Qualität künftig zuverlässig eingehalten wird.
+
+Bitte lassen Sie insbesondere die genannten Räume noch einmal gründlich reinigen und kontrollieren. Wir bitten um eine Rückmeldung, wann die Nachbesserung durchgeführt wird und wer die Kontrolle vor Ort übernimmt. Außerdem erwarten wir eine kurze Erklärung, wie ähnliche Versäumnisse künftig vermieden werden sollen.
+
+Mit freundlichen Grüßen
+Oliver Braun";mistral:7b;Beschwerde;;mittel;Oliver Braun;Der Absender beschwert sich über unzureichende Reinigung der Büroräume.;geprüft;105091;"{""datum"": null, ""kontakt"": ""Oliver Braun"", ""kategorie"": ""Beschwerde"", ""geprueft_am"": ""2026-11-22T09:51:06.369Z"", ""entscheidung"": ""korrigiert"", ""dringlichkeit"": ""mittel"", ""zusammenfassung"": ""Der Absender verlangt die Nachreinigung betroffener Räume und eine Erklärung zur Vermeidung weiterer Qualitätsmängel.""}";2026-11-22 00:48:05.503897+01;zusammenfassung_betreff
+38;38;kiprojektn8n@gmail.com;Reklamation wegen beschädigter Verpackung;2026-11-10 11:28:29+01;"Sehr geehrte Frau Lehmann,
+
+heute ist Ihre Lieferung bei uns eingetroffen. Leider war die äußere Verpackung an mehreren Stellen stark beschädigt. Beim Auspacken haben wir außerdem Kratzer an zwei Geräten festgestellt. Bitte teilen Sie uns mit, wie wir die Reklamation einreichen und Ersatz erhalten können. Fotos der Schäden können wir Ihnen bei Bedarf umgehend übermitteln.
+
+Bitte bewahren Sie die Verpackung bis zur abschließenden Bearbeitung der Reklamation auf. Teilen Sie uns mit, ob eine Prüfung durch Ihren Transportdienstleister erforderlich ist und welche Angaben Sie dafür benötigen. Wir bitten um eine Rückmeldung zum weiteren Vorgehen innerhalb von zwei Arbeitstagen.
+
+Mit freundlichen Grüßen
+Andreas Schmitt";llama3.1:8b;Beschwerde;2026-11-12;hoch;Andreas Schmitt;Der Absender beschwert sich über eine beschädigte Verpackung und Kratzer an zwei Geräten bei der Lieferung.;ok;104373;;2026-11-21 23:21:56.908346+01;
+38;78;kiprojektn8n@gmail.com;Reklamation wegen beschädigter Verpackung;2026-11-10 11:28:29+01;"Sehr geehrte Frau Lehmann,
+
+heute ist Ihre Lieferung bei uns eingetroffen. Leider war die äußere Verpackung an mehreren Stellen stark beschädigt. Beim Auspacken haben wir außerdem Kratzer an zwei Geräten festgestellt. Bitte teilen Sie uns mit, wie wir die Reklamation einreichen und Ersatz erhalten können. Fotos der Schäden können wir Ihnen bei Bedarf umgehend übermitteln.
+
+Bitte bewahren Sie die Verpackung bis zur abschließenden Bearbeitung der Reklamation auf. Teilen Sie uns mit, ob eine Prüfung durch Ihren Transportdienstleister erforderlich ist und welche Angaben Sie dafür benötigen. Wir bitten um eine Rückmeldung zum weiteren Vorgehen innerhalb von zwei Arbeitstagen.
+
+Mit freundlichen Grüßen
+Andreas Schmitt";mistral:7b;Beschwerde;2026-11-12;hoch;Andreas Schmitt;Reklamation wegen beschädigter Verpackung und Geräten.;geprüft;103552;"{""datum"": ""2026-11-12"", ""kontakt"": ""Andreas Schmitt"", ""kategorie"": ""Beschwerde"", ""geprueft_am"": ""2026-11-22T09:52:24.569Z"", ""entscheidung"": ""korrigiert"", ""dringlichkeit"": ""hoch"", ""zusammenfassung"": ""Der Absender meldet beschädigte Verpackungen und Geräte und verlangt Informationen zur Reklamation binnen zwei Arbeitstagen.""}";2026-11-22 00:49:49.188247+01;zusammenfassung_betreff
+39;39;kiprojektn8n@gmail.com;Wiederholte Ausfälle des Kundenportals;2026-11-10 11:28:31+01;"Guten Tag liebes IT-Support-Team,
+
+unser Kundenportal war in den vergangenen drei Arbeitstagen mehrfach nicht erreichbar. Die Ausfälle traten jeweils während der regulären Geschäftszeiten auf. Unsere Mitarbeitenden konnten dadurch wichtige Vorgänge nicht bearbeiten. Bitte untersuchen Sie die Ursache und informieren Sie uns über geplante Maßnahmen zur Stabilisierung. Wir benötigen bis Freitag eine kurze Stellungnahme mit einem Zeitplan.
+
+Bitte prüfen Sie auch, ob die Ausfälle mit den zuletzt vorgenommenen Systemänderungen zusammenhängen. Für unsere interne Planung benötigen wir Angaben zu möglichen Wartungsfenstern und einer erreichbaren Anlaufstelle bei erneuten Störungen. Bitte bestätigen Sie den Eingang dieser Meldung und nennen Sie eine Ticketnummer.
+
+Freundliche Grüße
+Julia Hartmann
+
+Telefon (fiktive Testdaten): +49 000 0000016";llama3.1:8b;Beschwerde;2026-11-13;hoch;Julia Hartmann, +49 000 0000016;Der Absender beschwert sich über wiederholte Ausfälle des Kundenportals, die wichtige Vorgänge behinderten und eine Stellungnahme mit Zeitplan bis Freitag benötigt werden.;ok;114837;;2026-11-21 23:23:51.952607+01;
+39;79;kiprojektn8n@gmail.com;Wiederholte Ausfälle des Kundenportals;2026-11-10 11:28:31+01;"Guten Tag liebes IT-Support-Team,
+
+unser Kundenportal war in den vergangenen drei Arbeitstagen mehrfach nicht erreichbar. Die Ausfälle traten jeweils während der regulären Geschäftszeiten auf. Unsere Mitarbeitenden konnten dadurch wichtige Vorgänge nicht bearbeiten. Bitte untersuchen Sie die Ursache und informieren Sie uns über geplante Maßnahmen zur Stabilisierung. Wir benötigen bis Freitag eine kurze Stellungnahme mit einem Zeitplan.
+
+Bitte prüfen Sie auch, ob die Ausfälle mit den zuletzt vorgenommenen Systemänderungen zusammenhängen. Für unsere interne Planung benötigen wir Angaben zu möglichen Wartungsfenstern und einer erreichbaren Anlaufstelle bei erneuten Störungen. Bitte bestätigen Sie den Eingang dieser Meldung und nennen Sie eine Ticketnummer.
+
+Freundliche Grüße
+Julia Hartmann
+
+Telefon (fiktive Testdaten): +49 000 0000016";mistral:7b;Anfrage;2026-11-13;hoch;Julia Hartmann, +49 000 0000016;Der Absender bittet um Untersuchung der Ursache für die wiederholten Ausfälle des Kundenportals und eine Stellungnahme mit einem Zeitplan bis Freitag.;ok;138251;;2026-11-22 00:52:07.560357+01;
+40;40;kiprojektn8n@gmail.com;Unstimmigkeiten bei der letzten Abrechnung;2026-11-10 11:28:32+01;"Sehr geehrter Herr König,
+
+bei der Kontrolle der aktuellen Abrechnung haben wir mehrere Abweichungen festgestellt. Zwei vereinbarte Rabatte wurden offenbar nicht berücksichtigt. Zusätzlich wurde eine Servicepauschale berechnet, die in unserem Vertrag nicht aufgeführt ist. Bitte überprüfen Sie die Rechnung und stellen Sie uns gegebenenfalls eine korrigierte Version aus. Bis zur Klärung bitten wir darum, den strittigen Betrag nicht anzumahnen.
+
+Bitte gleichen Sie die Abrechnung mit der zuletzt bestätigten Vertragsversion und den dazugehörigen Nachträgen ab. Wir bitten um eine nachvollziehbare Erläuterung jeder Korrektur, damit unsere Buchhaltung den Vorgang ordnungsgemäß verbuchen kann. Eine Rückmeldung mit dem Ergebnis der Prüfung erwarten wir bis spätestens Mittwoch.
+
+Mit freundlichen Grüßen
+Stefan Wolf";llama3.1:8b;Beschwerde;2026-11-11;hoch;Stefan Wolf;Der Absender beschwert sich über mehrere Abweichungen bei der letzten Abrechnung, darunter fehlende Rabatte und eine unberechtigte Servicepauschale.;ok;98379;;2026-11-21 23:25:30.490653+01;
+40;80;kiprojektn8n@gmail.com;Unstimmigkeiten bei der letzten Abrechnung;2026-11-10 11:28:32+01;"Sehr geehrter Herr König,
+
+bei der Kontrolle der aktuellen Abrechnung haben wir mehrere Abweichungen festgestellt. Zwei vereinbarte Rabatte wurden offenbar nicht berücksichtigt. Zusätzlich wurde eine Servicepauschale berechnet, die in unserem Vertrag nicht aufgeführt ist. Bitte überprüfen Sie die Rechnung und stellen Sie uns gegebenenfalls eine korrigierte Version aus. Bis zur Klärung bitten wir darum, den strittigen Betrag nicht anzumahnen.
+
+Bitte gleichen Sie die Abrechnung mit der zuletzt bestätigten Vertragsversion und den dazugehörigen Nachträgen ab. Wir bitten um eine nachvollziehbare Erläuterung jeder Korrektur, damit unsere Buchhaltung den Vorgang ordnungsgemäß verbuchen kann. Eine Rückmeldung mit dem Ergebnis der Prüfung erwarten wir bis spätestens Mittwoch.
+
+Mit freundlichen Grüßen
+Stefan Wolf";mistral:7b;Beschwerde;2026-11-11;hoch;Stefan Wolf;Der Absender beschwert sich über Unstimmigkeiten bei der letzten Abrechnung und bittet um eine korrigierte Version.;ok;115765;;2026-11-22 00:54:03.44835+01;

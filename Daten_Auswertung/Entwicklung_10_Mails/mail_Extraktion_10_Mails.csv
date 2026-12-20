@@ -1,0 +1,177 @@
+mail_id;extraktion_id;absender;betreff;empfangen_am;originaltext;modell;kategorie;datum;dringlichkeit;kontakt;zusammenfassung;review_status;dauer_ms;review_korrektur;erstellt_am;review_grund
+1;11;kiprojektn8n@gmail.com;New document naming convention;2026-11-10 11:26:26+01;"Dear Project Teams,
+
+A standard naming convention for project documents will take effect next Monday. Each file name should include the project code, document type, version number, and date. This change is intended to make documents easier to locate and reduce duplicate files. Please update newly created documents and apply the convention to files that are currently under review. The project management office will provide examples in the shared workspace.
+
+Please avoid using spaces or special characters in file names where possible. Existing archived documents do not need to be renamed unless they are reopened for active work. Team leads should check a sample of project files during the next status meeting.
+
+Sincerely,
+Matthew Hall, Project Management Office
+
+Telefon (fiktive Testdaten): +49 000 0000003";llama3.1:8b;Sonstiges;16.11.2026;mittel;Matthew Hall, +49 000 0000003;Der Absender kündigt eine neue Dokumenten-Namenskonvention an, die ab nächsten Montag in Kraft treten wird.;ok;455514;;2026-11-19 12:20:33.610313+01;
+1;1;kiprojektn8n@gmail.com;New document naming convention;2026-11-10 11:26:26+01;"Dear Project Teams,
+
+A standard naming convention for project documents will take effect next Monday. Each file name should include the project code, document type, version number, and date. This change is intended to make documents easier to locate and reduce duplicate files. Please update newly created documents and apply the convention to files that are currently under review. The project management office will provide examples in the shared workspace.
+
+Please avoid using spaces or special characters in file names where possible. Existing archived documents do not need to be renamed unless they are reopened for active work. Team leads should check a sample of project files during the next status meeting.
+
+Sincerely,
+Matthew Hall, Project Management Office
+
+Telefon (fiktive Testdaten): +49 000 0000003";mistral:7b;Sonstiges;16.11.2026;mittel;Matthew Hall, +49 000 0000003;Der Absender informiert über eine neue Dokumentennamenkonvention für Projekte, die ab dem nächsten Montag in Kraft treten soll.;ok;530024;;2026-11-19 11:27:09.170764+01;
+2;12;kiprojektn8n@gmail.com;Bestellung von Büromaterial für Dezember;2026-11-10 11:28:25+01;"Sehr geehrte Frau Sommer,
+
+hiermit bestellen wir die folgenden Artikel für unseren Standort Wiesbaden. Wir benötigen 20 Packungen Kopierpapier, 15 schwarze Tonerkartuschen und 10 Ordner-Sets. Bitte bestätigen Sie die Verfügbarkeit sowie den voraussichtlichen Liefertermin. Die Lieferung soll an unsere Warenannahme in der Mainzer Straße erfolgen. Bitte führen Sie unsere Bestellnummer EK-2026-119 auf der Rechnung auf.
+
+Bitte verpacken Sie die Tonerkartuschen transportsicher und kennzeichnen Sie die Lieferung mit unserer Bestellnummer. Sollte ein Artikel nicht vollständig verfügbar sein, stimmen Sie eine Teillieferung bitte vorab mit uns ab. Wir bitten um eine kurze Rückmeldung zur Bestellung bis spätestens zum nächsten Werktag.
+
+Mit freundlichen Grüßen
+Katharina Vogel
+
+Telefon (fiktive Testdaten): +49 000 0000015";llama3.1:8b;Bestellung;;niedrig;Katharina Vogel, +49 000 0000015;Der Absender bestellt 20 Packungen Kopierpapier, 15 schwarze Tonerkartuschen und 10 Ordner-Sets für den Standort Wiesbaden.;ok;124917;;2026-11-19 12:22:39.059307+01;
+2;2;kiprojektn8n@gmail.com;Bestellung von Büromaterial für Dezember;2026-11-10 11:28:25+01;"Sehr geehrte Frau Sommer,
+
+hiermit bestellen wir die folgenden Artikel für unseren Standort Wiesbaden. Wir benötigen 20 Packungen Kopierpapier, 15 schwarze Tonerkartuschen und 10 Ordner-Sets. Bitte bestätigen Sie die Verfügbarkeit sowie den voraussichtlichen Liefertermin. Die Lieferung soll an unsere Warenannahme in der Mainzer Straße erfolgen. Bitte führen Sie unsere Bestellnummer EK-2026-119 auf der Rechnung auf.
+
+Bitte verpacken Sie die Tonerkartuschen transportsicher und kennzeichnen Sie die Lieferung mit unserer Bestellnummer. Sollte ein Artikel nicht vollständig verfügbar sein, stimmen Sie eine Teillieferung bitte vorab mit uns ab. Wir bitten um eine kurze Rückmeldung zur Bestellung bis spätestens zum nächsten Werktag.
+
+Mit freundlichen Grüßen
+Katharina Vogel
+
+Telefon (fiktive Testdaten): +49 000 0000015";mistral:7b;Bestellung;;niedrig;Katharina Vogel, +49 000 0000015;Der Absender bestellt 20 Packungen Kopierpapier, 15 schwarze Tonerkartuschen und 10 Ordner-Sets für den Standort Wiesbaden.;ok;184037;;2026-11-19 11:30:13.644362+01;
+3;13;kiprojektn8n@gmail.com;Monthly expense report submission;2026-11-10 11:27:23+01;"Dear Finance Team,
+
+This is a reminder that monthly expense reports must be submitted by the fifth working day of each month. Please ensure that every claim includes the relevant receipts and project reference. Incomplete submissions may be returned for correction and could delay reimbursement. The updated expense template is available in the shared company folder. Thank you for your cooperation.
+
+Please submit reports through the designated expense management system rather than by email. Managers should review and approve their team's submissions before the monthly deadline. If you expect a delay because of missing receipts, contact Finance before the fifth working day.
+
+Best regards,
+William Harris, Finance";llama3.1:8b;Sonstiges;;niedrig;William Harris;Der Absender erinnert an die monatliche Einreichung von Spesenabrechnungen bis zum fünften Arbeitstag mit Belegen und Projektreferenz.;ok;91598;;2026-11-19 12:24:10.803554+01;
+3;3;kiprojektn8n@gmail.com;Monthly expense report submission;2026-11-10 11:27:23+01;"Dear Finance Team,
+
+This is a reminder that monthly expense reports must be submitted by the fifth working day of each month. Please ensure that every claim includes the relevant receipts and project reference. Incomplete submissions may be returned for correction and could delay reimbursement. The updated expense template is available in the shared company folder. Thank you for your cooperation.
+
+Please submit reports through the designated expense management system rather than by email. Managers should review and approve their team's submissions before the monthly deadline. If you expect a delay because of missing receipts, contact Finance before the fifth working day.
+
+Best regards,
+William Harris, Finance";mistral:7b;Sonstiges;;niedrig;William Harris;Erinnerung an monatliche Spesenabrechnung bis zum fünften Arbeitstag mit Belegen und Projektreferenz.;ok;129339;;2026-11-19 11:32:23.208924+01;
+4;14;kiprojektn8n@gmail.com;Informationen zu Schulungsterminen im Dezember;2026-11-10 11:27:03+01;"Sehr geehrte Damen und Herren,
+
+unser Vertriebsteam möchte im Dezember an einer Produktschulung teilnehmen. Auf Ihrer Website konnten wir leider keine aktuellen Termine finden. Bitte informieren Sie uns über verfügbare Präsenz- und Onlineformate. Zusätzlich benötigen wir Angaben zur Dauer, zu den Teilnahmegebühren und zu den Anmeldefristen. Vielen Dank für die Unterstützung.
+
+Für unsere Planung wäre außerdem wichtig zu wissen, wie viele Personen maximal an einer Schulung teilnehmen können. Bitte geben Sie an, ob die Unterlagen im Preis enthalten sind und ob die Teilnehmenden im Anschluss eine Teilnahmebescheinigung erhalten. Wir würden bevorzugt einen Termin in der ersten Dezemberhälfte buchen.
+
+Mit freundlichen Grüßen
+Markus Hoffmann
+
+Telefon (fiktive Testdaten): +49 000 0000007";llama3.1:8b;Anfrage;;niedrig;Markus Hoffmann, +49 000 0000007;Der Absender bittet um Informationen zu verfügbaren Schulungsterminen im Dezember, einschließlich Präsenz- und Onlineformaten, Teilnahmegebühren, Anmeldefristen und maximaler Teilnehmerzahl.;ok;113588;;2026-11-19 12:26:04.56358+01;
+4;4;kiprojektn8n@gmail.com;Informationen zu Schulungsterminen im Dezember;2026-11-10 11:27:03+01;"Sehr geehrte Damen und Herren,
+
+unser Vertriebsteam möchte im Dezember an einer Produktschulung teilnehmen. Auf Ihrer Website konnten wir leider keine aktuellen Termine finden. Bitte informieren Sie uns über verfügbare Präsenz- und Onlineformate. Zusätzlich benötigen wir Angaben zur Dauer, zu den Teilnahmegebühren und zu den Anmeldefristen. Vielen Dank für die Unterstützung.
+
+Für unsere Planung wäre außerdem wichtig zu wissen, wie viele Personen maximal an einer Schulung teilnehmen können. Bitte geben Sie an, ob die Unterlagen im Preis enthalten sind und ob die Teilnehmenden im Anschluss eine Teilnahmebescheinigung erhalten. Wir würden bevorzugt einen Termin in der ersten Dezemberhälfte buchen.
+
+Mit freundlichen Grüßen
+Markus Hoffmann
+
+Telefon (fiktive Testdaten): +49 000 0000007";mistral:7b;Anfrage;;niedrig;Markus Hoffmann, +49 000 0000007;Der Absender benötigt Informationen zu Schulungsterminen im Dezember, dazu Angaben zur Dauer, zu den Teilnahmegebühren und zu den Anmeldefristen.;ok;167558;;2026-11-19 11:35:11.088053+01;
+5;15;kiprojektn8n@gmail.com;Beschwerde über lange Wartezeiten am Servicetelefon;2026-11-10 11:27:59+01;"Guten Tag Kundenservice,
+
+wir haben in den vergangenen zwei Wochen mehrfach versucht, Ihre Serviceabteilung telefonisch zu erreichen. Dabei mussten wir jeweils länger als 30 Minuten warten, ohne mit einem Mitarbeiter verbunden zu werden. Für dringende Rückfragen ist dieser Zustand nicht akzeptabel. Bitte prüfen Sie die Erreichbarkeit und teilen Sie uns mit, ob es eine direkte Kontaktmöglichkeit für Geschäftskunden gibt. Wir erwarten eine Verbesserung des Services.
+
+Bitte teilen Sie uns mit, zu welchen Zeiten die telefonische Auslastung besonders hoch ist und ob ein Rückrufservice angeboten wird. Wir benötigen für Geschäftskunden eine verlässliche Möglichkeit, dringende Störungen ohne lange Wartezeiten zu melden. Eine kurze Information zu bereits geplanten Verbesserungen wäre ebenfalls hilfreich.
+
+Freundliche Grüße
+Ralf Günther";llama3.1:8b;Beschwerde;;hoch;Ralf Günther;Der Absender beschwert sich über lange Wartezeiten am Servicetelefon und bittet um Verbesserung des Services.;ok;93228;;2026-11-19 12:27:37.908785+01;
+5;5;kiprojektn8n@gmail.com;Beschwerde über lange Wartezeiten am Servicetelefon;2026-11-10 11:27:59+01;"Guten Tag Kundenservice,
+
+wir haben in den vergangenen zwei Wochen mehrfach versucht, Ihre Serviceabteilung telefonisch zu erreichen. Dabei mussten wir jeweils länger als 30 Minuten warten, ohne mit einem Mitarbeiter verbunden zu werden. Für dringende Rückfragen ist dieser Zustand nicht akzeptabel. Bitte prüfen Sie die Erreichbarkeit und teilen Sie uns mit, ob es eine direkte Kontaktmöglichkeit für Geschäftskunden gibt. Wir erwarten eine Verbesserung des Services.
+
+Bitte teilen Sie uns mit, zu welchen Zeiten die telefonische Auslastung besonders hoch ist und ob ein Rückrufservice angeboten wird. Wir benötigen für Geschäftskunden eine verlässliche Möglichkeit, dringende Störungen ohne lange Wartezeiten zu melden. Eine kurze Information zu bereits geplanten Verbesserungen wäre ebenfalls hilfreich.
+
+Freundliche Grüße
+Ralf Günther";mistral:7b;Beschwerde;;hoch;Ralf Günther;Der Absender beschwert sich über lange Wartezeiten am Servicetelefon.;geprüft;126476;"{""datum"": null, ""kontakt"": ""Ralf Günther"", ""kategorie"": ""Beschwerde"", ""geprueft_am"": ""2026-11-19T11:54:26.992Z"", ""entscheidung"": ""korrigiert"", ""dringlichkeit"": ""hoch"", ""zusammenfassung"": ""Der Kunde beschwert sich über lange telefonische Wartezeiten und fordert eine zuverlässige Kontaktmöglichkeit für Geschäftskunden sowie Informationen zu geplanten Serviceverbesserungen.""}";2026-11-19 11:37:17.735566+01;zusammenfassung_betreff
+6;16;kiprojektn8n@gmail.com;Anfrage zu Lizenzoptionen für die neue Software;2026-11-10 11:28:16+01;"Sehr geehrte Frau Hartwig,
+
+wir prüfen derzeit den Einsatz Ihrer Software in mehreren Abteilungen. Bitte erläutern Sie uns die Unterschiede zwischen der Standard- und der Enterprise-Lizenz. Besonders interessieren uns die Nutzerbegrenzung, die Möglichkeiten zur zentralen Administration und die Supportleistungen. Bitte senden Sie uns außerdem ein unverbindliches Angebot für 35 Arbeitsplätze. Eine Rückmeldung bis Ende dieser Woche wäre hilfreich.
+
+Bitte führen Sie die einmaligen Einrichtungskosten und die laufenden Gebühren getrennt auf. Wichtig wäre außerdem, ob Updates und zukünftige Versionswechsel in der Lizenz enthalten sind. Wir vergleichen derzeit mehrere Angebote und möchten die Entscheidung bis zum 20. November vorbereiten.
+
+Mit freundlichen Grüßen
+Robert Neumann";llama3.1:8b;Anfrage;13.11.2026;hoch;Robert Neumann;Der Absender bittet um eine Erklärung der Lizenzoptionen für die neue Software, insbesondere der Unterschiede zwischen Standard- und Enterprise-Lizenz.;ok;96600;;2026-11-19 12:29:14.660967+01;
+6;6;kiprojektn8n@gmail.com;Anfrage zu Lizenzoptionen für die neue Software;2026-11-10 11:28:16+01;"Sehr geehrte Frau Hartwig,
+
+wir prüfen derzeit den Einsatz Ihrer Software in mehreren Abteilungen. Bitte erläutern Sie uns die Unterschiede zwischen der Standard- und der Enterprise-Lizenz. Besonders interessieren uns die Nutzerbegrenzung, die Möglichkeiten zur zentralen Administration und die Supportleistungen. Bitte senden Sie uns außerdem ein unverbindliches Angebot für 35 Arbeitsplätze. Eine Rückmeldung bis Ende dieser Woche wäre hilfreich.
+
+Bitte führen Sie die einmaligen Einrichtungskosten und die laufenden Gebühren getrennt auf. Wichtig wäre außerdem, ob Updates und zukünftige Versionswechsel in der Lizenz enthalten sind. Wir vergleichen derzeit mehrere Angebote und möchten die Entscheidung bis zum 20. November vorbereiten.
+
+Mit freundlichen Grüßen
+Robert Neumann";mistral:7b;Anfrage;13.11.2026;hoch;Robert Neumann;Der Absender bittet um Erläuterung der Unterschiede zwischen Standard- und Enterprise-Lizenz, Nutzerbegrenzung, zentrale Administration, Supportleistungen und unverbindliches Angebot für 35 Arbeitsplätze.;ok;224034;;2026-11-19 11:41:02.036612+01;
+7;17;kiprojektn8n@gmail.com;Invitation to supplier performance discussion;2026-11-10 11:27:33+01;"Dear Mr. Brown,
+
+We would like to invite you to a supplier performance discussion next month. The purpose is to review delivery reliability, product quality, and communication processes. We propose Monday, 14 December, at 9:30 a.m. at our head office. Please confirm whether you can attend or suggest another suitable date. The procurement team will send the meeting agenda once the appointment is confirmed.
+
+Please bring the latest delivery performance figures and any open quality reports to the discussion. We would also like to agree on measurable improvement actions and a review date for the next quarter. If you need visitor access to the head office, please send us the names of the attendees in advance.
+
+Sincerely,
+Olivia Davis
+
+Telefon (fiktive Testdaten): +49 000 0000010";llama3.1:8b;Termin;14.12.2026;niedrig;Olivia Davis, +49 000 0000010;Der Absender kündigt eine Terminankündigung für eine Lieferantenleistungsdiskussion am 14. Dezember 2026 an.;ok;96411;;2026-11-19 12:30:51.180657+01;
+7;7;kiprojektn8n@gmail.com;Invitation to supplier performance discussion;2026-11-10 11:27:33+01;"Dear Mr. Brown,
+
+We would like to invite you to a supplier performance discussion next month. The purpose is to review delivery reliability, product quality, and communication processes. We propose Monday, 14 December, at 9:30 a.m. at our head office. Please confirm whether you can attend or suggest another suitable date. The procurement team will send the meeting agenda once the appointment is confirmed.
+
+Please bring the latest delivery performance figures and any open quality reports to the discussion. We would also like to agree on measurable improvement actions and a review date for the next quarter. If you need visitor access to the head office, please send us the names of the attendees in advance.
+
+Sincerely,
+Olivia Davis
+
+Telefon (fiktive Testdaten): +49 000 0000010";mistral:7b;Termin;14.12.2026;niedrig;Olivia Davis, +49 000 0000010;Der Absender lädt den Empfänger zu einer Lieferantendiskussion über Leistungsdaten und Kommunikationsprozesse ein.;ok;208505;;2026-11-19 11:44:30.855725+01;
+8;18;kiprojektn8n@gmail.com;Fehlende Rückmeldung zu unserem Support-Ticket;2026-11-10 11:26:56+01;"Guten Tag Herr Peters,
+
+am vergangenen Dienstag haben wir das Support-Ticket 59318 eröffnet. Trotz der angekündigten Bearbeitungszeit haben wir bisher keine Rückmeldung erhalten. Das Problem beeinträchtigt weiterhin die Arbeit unserer Buchhaltungsabteilung. Bitte geben Sie uns kurzfristig einen Status und nennen Sie einen Ansprechpartner. Wir bitten um eine Antwort bis spätestens morgen Mittag.
+
+Bitte prüfen Sie insbesondere, ob die Störung bereits einer technischen Analyse zugeordnet wurde. Sollte eine Lösung noch nicht absehbar sein, erwarten wir zumindest eine Zwischenmeldung mit den nächsten Bearbeitungsschritten. Bitte vermerken Sie die Auswirkungen auf die Buchhaltung auch im Ticketverlauf.
+
+Freundliche Grüße
+Melanie Frank";llama3.1:8b;Beschwerde;11.11.2026;hoch;Melanie Frank;Der Absender beschwert sich über die fehlende Rückmeldung zu unserem Support-Ticket 59318, das unsere Buchhaltungsabteilung beeinträchtigt.;ok;98487;;2026-11-19 12:32:29.893792+01;
+8;8;kiprojektn8n@gmail.com;Fehlende Rückmeldung zu unserem Support-Ticket;2026-11-10 11:26:56+01;"Guten Tag Herr Peters,
+
+am vergangenen Dienstag haben wir das Support-Ticket 59318 eröffnet. Trotz der angekündigten Bearbeitungszeit haben wir bisher keine Rückmeldung erhalten. Das Problem beeinträchtigt weiterhin die Arbeit unserer Buchhaltungsabteilung. Bitte geben Sie uns kurzfristig einen Status und nennen Sie einen Ansprechpartner. Wir bitten um eine Antwort bis spätestens morgen Mittag.
+
+Bitte prüfen Sie insbesondere, ob die Störung bereits einer technischen Analyse zugeordnet wurde. Sollte eine Lösung noch nicht absehbar sein, erwarten wir zumindest eine Zwischenmeldung mit den nächsten Bearbeitungsschritten. Bitte vermerken Sie die Auswirkungen auf die Buchhaltung auch im Ticketverlauf.
+
+Freundliche Grüße
+Melanie Frank";mistral:7b;Beschwerde;11.11.2026;hoch;Melanie Frank;Der Absender bittet um einen Status zum Support-Ticket 59318 und nennt einen Ansprechpartner.;ok;136952;;2026-11-19 11:46:48.053071+01;
+9;19;kiprojektn8n@gmail.com;Anfrage zu den Bedingungen für Geschäftskunden;2026-11-10 11:28:36+01;"Sehr geehrte Frau Krüger,
+
+wir interessieren uns für eine längerfristige Zusammenarbeit mit Ihrem Unternehmen. Bitte senden Sie uns Ihre aktuellen Konditionen für Geschäftskunden zu. Relevant sind insbesondere Zahlungsziele, Mindestbestellmengen und mögliche Mengenrabatte. Teilen Sie uns bitte auch mit, ob ein persönlicher Ansprechpartner für die laufende Betreuung vorgesehen ist. Wir bedanken uns für Ihre Informationen.
+
+Bitte senden Sie uns auch Ihre aktuellen Allgemeinen Geschäftsbedingungen und Informationen zu möglichen Rahmenvereinbarungen. Für unsere interne Bewertung benötigen wir außerdem Angaben zu Liefergebieten und üblichen Lieferzeiten. Wenn Sie unterschiedliche Konditionen nach Jahresumsatz anbieten, wäre eine entsprechende Übersicht hilfreich.
+
+Mit freundlichen Grüßen
+Thomas Richter";llama3.1:8b;Anfrage;;niedrig;Thomas Richter;Der Absender bittet um die aktuellen Konditionen für Geschäftskunden, einschließlich Zahlungsziele, Mindestbestellmengen und mögliche Mengenrabatte.;ok;103781;;2026-11-19 12:34:13.867892+01;
+9;9;kiprojektn8n@gmail.com;Anfrage zu den Bedingungen für Geschäftskunden;2026-11-10 11:28:36+01;"Sehr geehrte Frau Krüger,
+
+wir interessieren uns für eine längerfristige Zusammenarbeit mit Ihrem Unternehmen. Bitte senden Sie uns Ihre aktuellen Konditionen für Geschäftskunden zu. Relevant sind insbesondere Zahlungsziele, Mindestbestellmengen und mögliche Mengenrabatte. Teilen Sie uns bitte auch mit, ob ein persönlicher Ansprechpartner für die laufende Betreuung vorgesehen ist. Wir bedanken uns für Ihre Informationen.
+
+Bitte senden Sie uns auch Ihre aktuellen Allgemeinen Geschäftsbedingungen und Informationen zu möglichen Rahmenvereinbarungen. Für unsere interne Bewertung benötigen wir außerdem Angaben zu Liefergebieten und üblichen Lieferzeiten. Wenn Sie unterschiedliche Konditionen nach Jahresumsatz anbieten, wäre eine entsprechende Übersicht hilfreich.
+
+Mit freundlichen Grüßen
+Thomas Richter";mistral:7b;Anfrage;;niedrig;Thomas Richter;Der Absender bittet um die aktuellen Konditionen für Geschäftskunden, Zahlungsziele, Mindestbestellmengen, Mengenrabatte, persönlichen Ansprechpartner für die laufende Betreuung, Allgemeine Geschäftsbedingungen, Informationen zu möglichen Rahmenvereinbarungen, Liefergebiete, üblichen Lieferzeiten und unterschiedliche Konditionen nach Jahresumsatz.;ok;222142;;2026-11-19 11:50:30.434519+01;
+10;20;kiprojektn8n@gmail.com;Bestellung von Netzteilen und Dockingstationen;2026-11-10 11:27:50+01;"Sehr geehrter Herr Meier,
+
+für die Ausstattung unseres neuen Arbeitsplatzbereichs bestellen wir hiermit zehn USB-C-Dockingstationen und zwölf kompatible Netzteile. Bitte achten Sie darauf, dass alle Geräte die in Ihrem Angebot genannten technischen Spezifikationen erfüllen. Die Lieferung soll möglichst gesammelt erfolgen. Bitte senden Sie die Auftragsbestätigung an diese E-Mail-Adresse und nennen Sie den geplanten Versandtag. Vielen Dank.
+
+Bitte prüfen Sie vor dem Versand nochmals die Kompatibilität der Netzteile mit den bestellten Dockingstationen. Sollte eine der Positionen nicht innerhalb des geplanten Zeitraums lieferbar sein, erwarten wir eine Information mit einem konkreten Nachliefertermin. Die Lieferung ist für die zentrale Warenannahme zwischen 08:00 und 15:00 Uhr vorgesehen.
+
+Mit freundlichen Grüßen
+Lena Schreiber";llama3.1:8b;Bestellung;;niedrig;Lena Schreiber;Der Absender bestellt zehn USB-C-Dockingstationen und zwölf kompatible Netzteile für den neuen Arbeitsplatzbereich.;ok;99901;;2026-11-19 12:35:53.895934+01;
+10;10;kiprojektn8n@gmail.com;Bestellung von Netzteilen und Dockingstationen;2026-11-10 11:27:50+01;"Sehr geehrter Herr Meier,
+
+für die Ausstattung unseres neuen Arbeitsplatzbereichs bestellen wir hiermit zehn USB-C-Dockingstationen und zwölf kompatible Netzteile. Bitte achten Sie darauf, dass alle Geräte die in Ihrem Angebot genannten technischen Spezifikationen erfüllen. Die Lieferung soll möglichst gesammelt erfolgen. Bitte senden Sie die Auftragsbestätigung an diese E-Mail-Adresse und nennen Sie den geplanten Versandtag. Vielen Dank.
+
+Bitte prüfen Sie vor dem Versand nochmals die Kompatibilität der Netzteile mit den bestellten Dockingstationen. Sollte eine der Positionen nicht innerhalb des geplanten Zeitraums lieferbar sein, erwarten wir eine Information mit einem konkreten Nachliefertermin. Die Lieferung ist für die zentrale Warenannahme zwischen 08:00 und 15:00 Uhr vorgesehen.
+
+Mit freundlichen Grüßen
+Lena Schreiber";mistral:7b;Bestellung;;niedrig;Lena Schreiber;Der Absender bestellt zehn USB-C-Dockingstationen und zwölf kompatible Netzteile.;ok;142123;;2026-11-19 11:52:52.72201+01;
